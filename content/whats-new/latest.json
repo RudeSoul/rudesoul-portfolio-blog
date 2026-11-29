@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-11-29T14:36:56.187Z",
+  "lastUpdated": "2026-11-29T23:23:00.518Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Google Antigravity ACP using 'custom-agent' consumes 4x quota per token",
+      "title": "MIT Cryptography Workshop Explores Anthropic Results",
       "category": "AI & LLMs",
-      "summary": "Google's Antigravity ACP has been reported to consume four times the quota per token when utilizing the 'custom-agent' feature. This development raises concerns for developers relying on quota management in AI applications.",
-      "sourceUrl": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "summary": "A recent panel at MIT's cryptography workshop focused on understanding the implications of Anthropic's research in AI safety and alignment. Developers and engineers should pay attention to these discussions as they shape future AI governance and ethical considerations.",
+      "sourceUrl": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
       "sourceName": "GitHub",
-      "timeAgo": "3h ago"
+      "timeAgo": "1h ago"
     },
     {
       "id": "2",
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "category": "AI & LLMs",
-      "summary": "A new initiative is leveraging crowdsourcing to develop AI agents aimed at solving the P vs NP problem, a fundamental question in computer science. This project could potentially lead to breakthroughs in algorithm efficiency and computational theory.",
-      "sourceUrl": "https://pequalnp.com/pnp",
-      "sourceName": "pequalnp.com",
-      "timeAgo": "53m ago"
+      "title": "Nearly 2 Billion Credentials Exposed in Database Leak",
+      "category": "Security",
+      "summary": "A new report reveals that nearly 2 billion user credentials were found in a publicly accessible database, raising significant security concerns. Developers and engineers must prioritize security measures to protect user data and prevent breaches.",
+      "sourceUrl": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "sourceName": "ExpressVPN",
+      "timeAgo": "5h ago"
     },
     {
       "id": "3",
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "title": "Google Antigravity ACP Consumes 4x Quota Per Token",
       "category": "Web Development",
-      "summary": "A recent analysis reveals that over half of WordPress sites are running PHP versions that will reach end-of-life by January, posing significant security risks. Developers and site maintainers are urged to update their PHP versions to ensure ongoing support and security.",
-      "sourceUrl": "https://adamgreenough.net/blog/wordpress-php-versions/",
-      "sourceName": "adamgreenough.net",
-      "timeAgo": "13h ago"
+      "summary": "A recent issue reported on GitHub indicates that the Google Antigravity ACP tool is consuming four times the expected quota per token, leading to potential inefficiencies in resource usage. Developers using this tool should investigate and optimize their implementations to avoid excessive costs.",
+      "sourceUrl": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "sourceName": "GitHub",
+      "timeAgo": "12h ago"
     },
     {
       "id": "4",
-      "title": "PocketBase has moved off GitHub",
-      "category": "Open Source",
-      "summary": "PocketBase has officially migrated away from GitHub, signaling a shift in its development and community engagement strategy. This move may impact how contributors interact with the project and could influence the open-source ecosystem.",
-      "sourceUrl": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "sourceName": "GitHub",
-      "timeAgo": "16h ago"
+      "title": "TrojanMaxxing: New Approach to VLM Backdoors",
+      "category": "AI & LLMs",
+      "summary": "The paper 'TrojanMaxxing' introduces a novel method for exploiting vulnerabilities in vectorized language models (VLMs) through weight-space programming. This development is crucial for AI researchers and engineers focused on enhancing model security and robustness.",
+      "sourceUrl": "https://arxiv.org/abs/2611.27425",
+      "sourceName": "arXiv",
+      "timeAgo": "6h ago"
     },
     {
       "id": "5",
-      "title": "Gmail 'Send as' ends January 2027",
-      "category": "Web Development",
-      "summary": "Google has announced that the 'Send as' feature in Gmail will be discontinued by January 2027, affecting how users manage multiple email identities. Developers and users should prepare for this change to avoid disruptions in email communication.",
-      "sourceUrl": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "sourceName": "emailfa.st",
-      "timeAgo": "18h ago"
+      "title": "Federal Cases Reveal Chip Smuggling Route to China",
+      "category": "Systems & Architecture",
+      "summary": "Recent federal cases have traced $974 million worth of Nvidia chips and servers to a smuggling route into China, highlighting significant supply chain vulnerabilities. Engineers and developers in the hardware sector should be aware of these risks and consider the implications for their operations.",
+      "sourceUrl": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "sourceName": "AI Lately",
+      "timeAgo": "4h ago"
     }
   ]
 }
