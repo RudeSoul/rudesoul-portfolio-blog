@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-01T07:56:50.114Z",
+  "lastUpdated": "2026-12-02T14:39:49.977Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "category": "Open Source",
-      "summary": "Cloudflare has released its Clairic System One extraction models as open-weight, allowing developers to utilize these advanced models in their own applications. This move promotes transparency and collaboration in AI development, which is crucial for innovation in the field.",
-      "sourceUrl": "https://blog.cloudflare.com/open-clairic/",
-      "sourceName": "Cloudflare",
-      "timeAgo": "4h ago"
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "category": "AI & LLMs",
+      "summary": "DeepMind has introduced CellGemma, a model designed to predict cell responses, significantly enhancing the speed of discovering new cancer therapies. This development is crucial for researchers and developers in the biomedical field, as it leverages AI to improve treatment outcomes.",
+      "sourceUrl": "https://deepmind.google/models/gemma/cellgemma/",
+      "sourceName": "DeepMind",
+      "timeAgo": "5h ago"
     },
     {
       "id": "2",
-      "title": "DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
       "category": "AI & LLMs",
-      "summary": "DoorDash has successfully optimized its LLM search capabilities, achieving a 98% reduction in costs while maintaining accuracy. This development showcases the potential for cost-effective AI solutions in large-scale applications.",
-      "sourceUrl": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-      "sourceName": "DoorDash",
-      "timeAgo": "13h ago"
+      "summary": "Amazon has unveiled Ergo, an innovative open-weights model that promises to deliver high performance at a lower cost, making advanced AI capabilities more accessible. This is a significant advancement for developers looking to integrate AI into their applications without incurring hefty expenses.",
+      "sourceUrl": "https://www.aboutamazon.com/amazon-ergo",
+      "sourceName": "Amazon",
+      "timeAgo": "20h ago"
     },
     {
       "id": "3",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "category": "Security",
-      "summary": "Anthropic has released an initial assessment of lattice cryptography, which is pivotal for developing secure post-quantum cryptographic systems. Understanding these findings is essential for engineers focused on enhancing security protocols in the face of quantum computing threats.",
-      "sourceUrl": "https://cirg.org/statements/1/",
-      "sourceName": "CIRG",
-      "timeAgo": "9h ago"
+      "title": "TinyGo 0.45.0 Released",
+      "category": "Open Source",
+      "summary": "The latest release of TinyGo, version 0.45.0, introduces several enhancements and bug fixes aimed at improving the performance of Go applications on small devices. Developers working on IoT and embedded systems should take note of these updates to optimize their projects.",
+      "sourceUrl": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "sourceName": "GitHub",
+      "timeAgo": "10h ago"
     },
     {
       "id": "4",
-      "title": "Homomorphic Encrypted Llama 3.1 8B at 1.7 Tokens Per Second",
-      "category": "AI & LLMs",
-      "summary": "The latest version of the Llama model has achieved impressive performance with homomorphic encryption, processing at 1.7 tokens per second. This advancement is significant for developers working on privacy-preserving AI applications.",
-      "sourceUrl": "https://bel.belfortlabs.com/",
-      "sourceName": "Belfort Labs",
-      "timeAgo": "9h ago"
+      "title": "OpenMono: The open-source mono font",
+      "category": "Open Source",
+      "summary": "OpenMono has launched as an open-source mono font, providing developers with a stylish and functional typeface for coding. This initiative enhances the developer experience by offering a free alternative that can be easily integrated into various projects.",
+      "sourceUrl": "https://openmono.com/",
+      "sourceName": "OpenMono",
+      "timeAgo": "11h ago"
     },
     {
       "id": "5",
-      "title": "Satmux: 3.6x Faster Inflight Wi-Fi via BBR TCP Multiplexing",
-      "category": "Systems & Architecture",
-      "summary": "The Satmux project introduces a new method for inflight Wi-Fi that enhances speed by 3.6 times using BBR TCP multiplexing. This innovation is crucial for improving user experience in aviation connectivity solutions.",
-      "sourceUrl": "https://github.com/Th0rgal/satmux",
-      "sourceName": "GitHub",
-      "timeAgo": "1d ago"
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "category": "Web Development",
+      "summary": "The release of Ty 1.0 introduces a fast type checker and language server for Python, aimed at improving code quality and developer productivity. This tool is particularly beneficial for web developers looking to enhance their Python applications with robust type checking.",
+      "sourceUrl": "https://astral.sh/blog/ty-1.0",
+      "sourceName": "Astral",
+      "timeAgo": "21h ago"
     }
   ]
 }
