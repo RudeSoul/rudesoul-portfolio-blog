@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-02T14:39:49.977Z",
+  "lastUpdated": "2026-12-03T19:06:41.884Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "title": "Prelude 9B Open European Model Released",
       "category": "AI & LLMs",
-      "summary": "DeepMind has introduced CellGemma, a model designed to predict cell responses, significantly enhancing the speed of discovering new cancer therapies. This development is crucial for researchers and developers in the biomedical field, as it leverages AI to improve treatment outcomes.",
-      "sourceUrl": "https://deepmind.google/models/gemma/cellgemma/",
-      "sourceName": "DeepMind",
-      "timeAgo": "5h ago"
+      "summary": "The Prelude 9B model has been launched as an open European alternative for large language models, aimed at fostering innovation and collaboration in AI development. This initiative is significant for developers looking for accessible AI tools that prioritize European data privacy standards.",
+      "sourceUrl": "https://openeurollm.eu/blog/prelude-announcement",
+      "sourceName": "OpenEUROllm",
+      "timeAgo": "1h ago"
     },
     {
       "id": "2",
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "title": "How Far Behind Are Open-Weight Models?",
       "category": "AI & LLMs",
-      "summary": "Amazon has unveiled Ergo, an innovative open-weights model that promises to deliver high performance at a lower cost, making advanced AI capabilities more accessible. This is a significant advancement for developers looking to integrate AI into their applications without incurring hefty expenses.",
-      "sourceUrl": "https://www.aboutamazon.com/amazon-ergo",
-      "sourceName": "Amazon",
-      "timeAgo": "20h ago"
+      "summary": "A new analysis explores the performance gap between open-weight models and their proprietary counterparts, providing insights into the current state of open-source AI. Developers should consider these findings when choosing models for their applications, as they highlight both strengths and weaknesses.",
+      "sourceUrl": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "sourceName": "Sebastian Raschka",
+      "timeAgo": "2h ago"
     },
     {
       "id": "3",
-      "title": "TinyGo 0.45.0 Released",
-      "category": "Open Source",
-      "summary": "The latest release of TinyGo, version 0.45.0, introduces several enhancements and bug fixes aimed at improving the performance of Go applications on small devices. Developers working on IoT and embedded systems should take note of these updates to optimize their projects.",
-      "sourceUrl": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "title": "Laravel for COBOL: Bridging Old and New Technologies",
+      "category": "Web Development",
+      "summary": "A new project integrates Laravel with COBOL, allowing developers to leverage modern web frameworks while working with legacy systems. This could streamline development processes and improve the maintainability of older applications.",
+      "sourceUrl": "https://github.com/pihedy/laravel-cobol",
       "sourceName": "GitHub",
-      "timeAgo": "10h ago"
+      "timeAgo": "2h ago"
     },
     {
       "id": "4",
-      "title": "OpenMono: The open-source mono font",
-      "category": "Open Source",
-      "summary": "OpenMono has launched as an open-source mono font, providing developers with a stylish and functional typeface for coding. This initiative enhances the developer experience by offering a free alternative that can be easily integrated into various projects.",
-      "sourceUrl": "https://openmono.com/",
-      "sourceName": "OpenMono",
-      "timeAgo": "11h ago"
+      "title": "Cloudflare's Commitment to Post-Quantum Security by 2027",
+      "category": "Security",
+      "summary": "Cloudflare has announced its plan to transition to fully post-quantum cryptographic systems by 2027, addressing the growing concerns around quantum computing threats. This move is crucial for developers and organizations looking to future-proof their security infrastructure.",
+      "sourceUrl": "https://blog.cloudflare.com/project-quantum-leap/",
+      "sourceName": "Cloudflare",
+      "timeAgo": "6h ago"
     },
     {
       "id": "5",
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "category": "Web Development",
-      "summary": "The release of Ty 1.0 introduces a fast type checker and language server for Python, aimed at improving code quality and developer productivity. This tool is particularly beneficial for web developers looking to enhance their Python applications with robust type checking.",
-      "sourceUrl": "https://astral.sh/blog/ty-1.0",
-      "sourceName": "Astral",
-      "timeAgo": "21h ago"
+      "title": "Post-Quantum Key Exchange Implemented in Tailscale v1.106",
+      "category": "Security",
+      "summary": "Tailscale has integrated post-quantum key exchange mechanisms in its latest release, enhancing security against potential quantum attacks. Developers using Tailscale for networking should take advantage of this upgrade to bolster their security posture.",
+      "sourceUrl": "https://tailscale.com/blog/pqc-key-exchange",
+      "sourceName": "Tailscale",
+      "timeAgo": "37m ago"
     }
   ]
 }
