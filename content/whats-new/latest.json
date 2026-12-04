@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-03T19:06:41.884Z",
+  "lastUpdated": "2026-12-04T14:07:01.626Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Prelude 9B Open European Model Released",
-      "category": "AI & LLMs",
-      "summary": "The Prelude 9B model has been launched as an open European alternative for large language models, aimed at fostering innovation and collaboration in AI development. This initiative is significant for developers looking for accessible AI tools that prioritize European data privacy standards.",
-      "sourceUrl": "https://openeurollm.eu/blog/prelude-announcement",
-      "sourceName": "OpenEUROllm",
-      "timeAgo": "1h ago"
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "category": "Security",
+      "summary": "Google has implemented new measures to enhance the security of HTTPS connections in Chrome, addressing vulnerabilities that could compromise user data. Developers should be aware of these updates to ensure their applications maintain compliance with the latest security standards.",
+      "sourceUrl": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "sourceName": "Google Blog",
+      "timeAgo": "8h ago"
     },
     {
       "id": "2",
-      "title": "How Far Behind Are Open-Weight Models?",
-      "category": "AI & LLMs",
-      "summary": "A new analysis explores the performance gap between open-weight models and their proprietary counterparts, providing insights into the current state of open-source AI. Developers should consider these findings when choosing models for their applications, as they highlight both strengths and weaknesses.",
-      "sourceUrl": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "sourceName": "Sebastian Raschka",
-      "timeAgo": "2h ago"
+      "title": "An OS with no threads: The Actor Model",
+      "category": "Systems & Architecture",
+      "summary": "This article explores the Actor Model as an alternative to traditional threading models in operating systems, highlighting its potential for simplifying concurrency. Developers should consider this paradigm shift for building more efficient and scalable applications.",
+      "sourceUrl": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "sourceName": "Timdbg",
+      "timeAgo": "4h ago"
     },
     {
       "id": "3",
-      "title": "Laravel for COBOL: Bridging Old and New Technologies",
-      "category": "Web Development",
-      "summary": "A new project integrates Laravel with COBOL, allowing developers to leverage modern web frameworks while working with legacy systems. This could streamline development processes and improve the maintainability of older applications.",
-      "sourceUrl": "https://github.com/pihedy/laravel-cobol",
-      "sourceName": "GitHub",
-      "timeAgo": "2h ago"
-    },
-    {
-      "id": "4",
-      "title": "Cloudflare's Commitment to Post-Quantum Security by 2027",
-      "category": "Security",
-      "summary": "Cloudflare has announced its plan to transition to fully post-quantum cryptographic systems by 2027, addressing the growing concerns around quantum computing threats. This move is crucial for developers and organizations looking to future-proof their security infrastructure.",
-      "sourceUrl": "https://blog.cloudflare.com/project-quantum-leap/",
-      "sourceName": "Cloudflare",
+      "title": "Intellectual Debt After Generative AI",
+      "category": "AI & LLMs",
+      "summary": "The piece discusses the concept of 'intellectual debt' that arises from the rapid adoption of generative AI technologies, emphasizing the need for responsible development practices. Engineers should reflect on their contributions to avoid potential pitfalls in AI deployment.",
+      "sourceUrl": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "sourceName": "Noema Magazine",
       "timeAgo": "6h ago"
     },
     {
+      "id": "4",
+      "title": "Future of Software Is Open Source",
+      "category": "Open Source",
+      "summary": "This article argues that the future of software development lies in open-source practices, advocating for collaboration and transparency in coding. Developers are encouraged to engage with and contribute to open-source projects to foster innovation.",
+      "sourceUrl": "https://bexx.io/post/future-of-software-is-open-source/",
+      "sourceName": "Bexx",
+      "timeAgo": "7h ago"
+    },
+    {
       "id": "5",
-      "title": "Post-Quantum Key Exchange Implemented in Tailscale v1.106",
+      "title": "Cloudflare will be fully post-quantum in 2027",
       "category": "Security",
-      "summary": "Tailscale has integrated post-quantum key exchange mechanisms in its latest release, enhancing security against potential quantum attacks. Developers using Tailscale for networking should take advantage of this upgrade to bolster their security posture.",
-      "sourceUrl": "https://tailscale.com/blog/pqc-key-exchange",
-      "sourceName": "Tailscale",
-      "timeAgo": "37m ago"
+      "summary": "Cloudflare has announced its commitment to achieving full post-quantum cryptography by 2027, a significant step towards securing data against future quantum threats. Developers should prepare for this transition to ensure their applications remain secure in a post-quantum world.",
+      "sourceUrl": "https://blog.cloudflare.com/project-quantum-leap/",
+      "sourceName": "Cloudflare Blog",
+      "timeAgo": "1d ago"
     }
   ]
 }
