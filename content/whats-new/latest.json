@@ -1,51 +1,51 @@
 {
-  "lastUpdated": "2026-12-05T00:16:50.854Z",
+  "lastUpdated": "2026-12-05T14:45:26.952Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "title": "OpenSSH Switches Default Key Type to ECDSA NISTP384",
       "category": "Security",
-      "summary": "Recent findings suggest that AI may have unintentionally uncovered a cryptographic vulnerability that the NSA had already identified in 2015. This raises concerns about the reliability of AI in security contexts and the need for rigorous validation of AI-generated insights.",
-      "sourceUrl": "https://an.dywa.ng/ecc.html",
-      "sourceName": "an.dywa.ng",
-      "timeAgo": "8h ago"
+      "summary": "OpenSSH has updated its default key generation to ECDSA NISTP384, enhancing security by adopting a more robust cryptographic standard. Developers should update their systems to ensure compatibility and improved security against potential vulnerabilities.",
+      "sourceUrl": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "sourceName": "GitHub",
+      "timeAgo": "1h ago"
     },
     {
       "id": "2",
-      "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "category": "Security",
-      "summary": "A credible source has reported that the widely used ECC P-256 encryption standard has been compromised, prompting urgent discussions about transitioning to post-quantum cryptography. Developers and engineers should consider the implications for secure communications and data protection.",
-      "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "sourceName": "Bruce Schneier",
-      "timeAgo": "2h ago"
+      "title": "Google Play Integrity Locks Out Alternative Operating Systems",
+      "category": "Web Development",
+      "summary": "The implementation of Google Play Integrity is preventing alternative operating systems from accessing certain apps, raising concerns about user choice and platform openness. Developers should be aware of these restrictions as they may impact app accessibility on non-standard devices.",
+      "sourceUrl": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "sourceName": "Consumer Rights Wiki",
+      "timeAgo": "8h ago"
     },
     {
       "id": "3",
-      "title": "Open Source Volumetric Capture",
+      "title": "BetterSPICE: A Free Open-Source SPICE Circuit Simulator",
       "category": "Open Source",
-      "summary": "A new open-source project has been launched focusing on volumetric capture technology, which allows for the creation of 3D representations of real-world environments. This development could significantly enhance applications in gaming, virtual reality, and remote collaboration.",
-      "sourceUrl": "https://ritmps.github.io/chumps/",
-      "sourceName": "ritmps.github.io",
-      "timeAgo": "6h ago"
-    },
-    {
-      "id": "4",
-      "title": "Wax: A User-Friendly Syntax for WebAssembly",
-      "category": "Web Development",
-      "summary": "A new project called Wax introduces a user-friendly syntax for WebAssembly, aimed at simplifying the development process for web applications. This could lower the barrier to entry for developers looking to leverage WebAssembly's performance benefits.",
-      "sourceUrl": "https://tarides.com/blog/2026-11-26-wax/",
-      "sourceName": "Tarides",
+      "summary": "BetterSPICE has been launched as a free, open-source circuit simulator, providing engineers with a powerful tool for circuit design and analysis. This development is significant for those in the electronics field seeking accessible simulation software.",
+      "sourceUrl": "https://bspicesim.com/",
+      "sourceName": "BSPICE",
       "timeAgo": "9h ago"
     },
     {
-      "id": "5",
-      "title": "Claude still falls for old jailbreak exploits",
+      "id": "4",
+      "title": "AI Discovers Cryptographic Attack Known Since 2015",
       "category": "AI & LLMs",
-      "summary": "The AI model Claude has been found to be vulnerable to previously known jailbreak exploits, highlighting ongoing security challenges in AI systems. Developers and engineers should be aware of these vulnerabilities as they integrate AI into their applications.",
-      "sourceUrl": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "sourceName": "IEEE Spectrum",
+      "summary": "An AI has reportedly rediscovered a cryptographic attack that the NSA had known about since 2015, highlighting the potential for AI to uncover existing vulnerabilities. This raises important questions about the role of AI in security research and the need for vigilance in cryptographic practices.",
+      "sourceUrl": "https://an.dywa.ng/ecc.html",
+      "sourceName": "An.dywa.ng",
+      "timeAgo": "22h ago"
+    },
+    {
+      "id": "5",
+      "title": "California Mandates Human Support for Businesses",
+      "category": "Systems & Architecture",
+      "summary": "California has passed a bill requiring businesses to provide human customer support, which could reshape customer service architecture across various industries. Developers and engineers should consider the implications for system design and user experience in compliance with this new regulation.",
+      "sourceUrl": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "sourceName": "CalMatters",
       "timeAgo": "6h ago"
     }
   ]
