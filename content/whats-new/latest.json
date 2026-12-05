@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-04T14:07:01.626Z",
+  "lastUpdated": "2026-12-05T00:16:50.854Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "category": "Security",
-      "summary": "Google has implemented new measures to enhance the security of HTTPS connections in Chrome, addressing vulnerabilities that could compromise user data. Developers should be aware of these updates to ensure their applications maintain compliance with the latest security standards.",
-      "sourceUrl": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "sourceName": "Google Blog",
+      "summary": "Recent findings suggest that AI may have unintentionally uncovered a cryptographic vulnerability that the NSA had already identified in 2015. This raises concerns about the reliability of AI in security contexts and the need for rigorous validation of AI-generated insights.",
+      "sourceUrl": "https://an.dywa.ng/ecc.html",
+      "sourceName": "an.dywa.ng",
       "timeAgo": "8h ago"
     },
     {
       "id": "2",
-      "title": "An OS with no threads: The Actor Model",
-      "category": "Systems & Architecture",
-      "summary": "This article explores the Actor Model as an alternative to traditional threading models in operating systems, highlighting its potential for simplifying concurrency. Developers should consider this paradigm shift for building more efficient and scalable applications.",
-      "sourceUrl": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "sourceName": "Timdbg",
-      "timeAgo": "4h ago"
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "category": "Security",
+      "summary": "A credible source has reported that the widely used ECC P-256 encryption standard has been compromised, prompting urgent discussions about transitioning to post-quantum cryptography. Developers and engineers should consider the implications for secure communications and data protection.",
+      "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "sourceName": "Bruce Schneier",
+      "timeAgo": "2h ago"
     },
     {
       "id": "3",
-      "title": "Intellectual Debt After Generative AI",
-      "category": "AI & LLMs",
-      "summary": "The piece discusses the concept of 'intellectual debt' that arises from the rapid adoption of generative AI technologies, emphasizing the need for responsible development practices. Engineers should reflect on their contributions to avoid potential pitfalls in AI deployment.",
-      "sourceUrl": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "sourceName": "Noema Magazine",
+      "title": "Open Source Volumetric Capture",
+      "category": "Open Source",
+      "summary": "A new open-source project has been launched focusing on volumetric capture technology, which allows for the creation of 3D representations of real-world environments. This development could significantly enhance applications in gaming, virtual reality, and remote collaboration.",
+      "sourceUrl": "https://ritmps.github.io/chumps/",
+      "sourceName": "ritmps.github.io",
       "timeAgo": "6h ago"
     },
     {
       "id": "4",
-      "title": "Future of Software Is Open Source",
-      "category": "Open Source",
-      "summary": "This article argues that the future of software development lies in open-source practices, advocating for collaboration and transparency in coding. Developers are encouraged to engage with and contribute to open-source projects to foster innovation.",
-      "sourceUrl": "https://bexx.io/post/future-of-software-is-open-source/",
-      "sourceName": "Bexx",
-      "timeAgo": "7h ago"
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "category": "Web Development",
+      "summary": "A new project called Wax introduces a user-friendly syntax for WebAssembly, aimed at simplifying the development process for web applications. This could lower the barrier to entry for developers looking to leverage WebAssembly's performance benefits.",
+      "sourceUrl": "https://tarides.com/blog/2026-11-26-wax/",
+      "sourceName": "Tarides",
+      "timeAgo": "9h ago"
     },
     {
       "id": "5",
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "category": "Security",
-      "summary": "Cloudflare has announced its commitment to achieving full post-quantum cryptography by 2027, a significant step towards securing data against future quantum threats. Developers should prepare for this transition to ensure their applications remain secure in a post-quantum world.",
-      "sourceUrl": "https://blog.cloudflare.com/project-quantum-leap/",
-      "sourceName": "Cloudflare Blog",
-      "timeAgo": "1d ago"
+      "title": "Claude still falls for old jailbreak exploits",
+      "category": "AI & LLMs",
+      "summary": "The AI model Claude has been found to be vulnerable to previously known jailbreak exploits, highlighting ongoing security challenges in AI systems. Developers and engineers should be aware of these vulnerabilities as they integrate AI into their applications.",
+      "sourceUrl": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "sourceName": "IEEE Spectrum",
+      "timeAgo": "6h ago"
     }
   ]
 }
