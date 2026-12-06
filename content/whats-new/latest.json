@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-06T14:44:33.180Z",
+  "lastUpdated": "2026-12-06T23:40:08.252Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "category": "Security",
-      "summary": "OpenSSH has introduced support for composite ML-DSA 87 and ECDSA p384, enhancing cryptographic security for SSH connections. This update is crucial for developers and engineers who prioritize secure communications in their applications.",
-      "sourceUrl": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "sourceName": "GitHub",
-      "timeAgo": "9h ago"
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "category": "Open Source",
+      "summary": "This article discusses the development of open-source models that can assist mathematicians in their research, enhancing the reliability and accessibility of mathematical tools. Developers and engineers should care because it promotes collaboration and innovation in mathematical research through open-source contributions.",
+      "sourceUrl": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "sourceName": "hy.tencent.ai",
+      "timeAgo": "7h ago"
     },
     {
       "id": "2",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "title": "LLM UI smells and how to avoid them",
       "category": "AI & LLMs",
-      "summary": "Microsoft has released MAI Transcribe 2.5, a significant update to its speech recognition technology that improves accuracy and usability. This advancement is important for developers working on voice-driven applications and services.",
-      "sourceUrl": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "sourceName": "Microsoft AI",
+      "summary": "This post provides insights into common pitfalls in designing user interfaces for large language models (LLMs) and offers strategies to mitigate these issues. Understanding these design flaws is crucial for developers aiming to create more effective and user-friendly AI applications.",
+      "sourceUrl": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "sourceName": "gist.github.com",
       "timeAgo": "10h ago"
     },
     {
       "id": "3",
-      "title": "LLM UI Smells and How to Avoid Them",
-      "category": "AI & LLMs",
-      "summary": "A new guide discusses common pitfalls in designing user interfaces for large language models and offers strategies to enhance user experience. This is vital for developers creating AI-driven applications that require effective user interaction.",
-      "sourceUrl": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "sourceName": "Gist",
-      "timeAgo": "1h ago"
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "category": "Open Source",
+      "summary": "A new open-source firmware has been released for MediaTek MT7601U USB WiFi cards, enabling better performance and compatibility for users. This development is significant for engineers and developers working on network solutions, as it enhances the capabilities of widely used hardware.",
+      "sourceUrl": "https://github.com/matu6968/open-mt7601u-fw",
+      "sourceName": "GitHub",
+      "timeAgo": "2h ago"
     },
     {
       "id": "4",
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "category": "Web Development",
-      "summary": "OpenBridge has launched a new standard aimed at improving user interfaces in industrial applications, focusing on usability and efficiency. This is significant for engineers and developers working in industrial tech who need reliable UI frameworks.",
-      "sourceUrl": "https://www.openbridge.no",
-      "sourceName": "OpenBridge",
-      "timeAgo": "17h ago"
+      "title": "How fast can you break an elliptic curve?",
+      "category": "Security",
+      "summary": "This article explores the speed at which elliptic curve cryptography can be compromised, providing insights into the security of cryptographic systems. Developers and security engineers should pay attention to this research to understand vulnerabilities in their cryptographic implementations.",
+      "sourceUrl": "https://ecdlp.live/",
+      "sourceName": "ecdlp.live",
+      "timeAgo": "5h ago"
     },
     {
       "id": "5",
-      "title": "The bitter lesson for agent memory",
-      "category": "AI & LLMs",
-      "summary": "A recent blog post explores the challenges and lessons learned in developing memory systems for AI agents, emphasizing the importance of memory architecture in AI performance. This insight is crucial for engineers working on AI systems that require effective memory management.",
-      "sourceUrl": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "sourceName": "Hatchery",
-      "timeAgo": "14h ago"
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "category": "Security",
+      "summary": "This story details the process of deciphering a cryptogram found in a law firm's window, showcasing practical applications of cryptography. Engineers and developers interested in security and cryptography will find this case study valuable for understanding real-world cryptographic challenges.",
+      "sourceUrl": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "sourceName": "dogatekin.com",
+      "timeAgo": "7h ago"
     }
   ]
 }
