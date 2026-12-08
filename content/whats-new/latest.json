@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-08T05:49:14.042Z",
+  "lastUpdated": "2026-12-08T17:15:32.585Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "category": "Security",
-      "summary": "A critical vulnerability has been identified in Linux kernels starting from version 4.11, allowing unprivileged users to hijack TCP ports. This flaw poses significant security risks for systems running affected kernels, making it crucial for developers and system administrators to apply patches promptly.",
-      "sourceUrl": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "sourceName": "OpenWall",
-      "timeAgo": "8h ago"
+      "title": "LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech",
+      "category": "Open Source",
+      "summary": "LibreOffice has seen a significant surge in downloads and donations as users increasingly move away from US-based technology solutions. This trend highlights the growing demand for open-source alternatives in the current tech landscape.",
+      "sourceUrl": "https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/",
+      "sourceName": "gadgeteer.co.za",
+      "timeAgo": "1h ago"
     },
     {
       "id": "2",
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "title": "Security Update Regarding HashiCorp CI Systems",
       "category": "Security",
-      "summary": "A long-standing vulnerability in the Linux kernel allows attackers to bypass firewalls using specially crafted IPv6 packets. This discovery highlights the importance of regular security audits and updates in maintaining system integrity.",
-      "sourceUrl": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "sourceName": "Orca Security",
-      "timeAgo": "8h ago"
-    },
-    {
-      "id": "3",
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "category": "AI & LLMs",
-      "summary": "Cohere has launched Transcribe 2, an open-weight speech recognition model that aims to democratize access to high-quality transcription technology. This development is significant for developers looking to integrate speech recognition into their applications without the constraints of proprietary systems.",
-      "sourceUrl": "https://cohere.com/blog/transcribe-2",
-      "sourceName": "Cohere",
-      "timeAgo": "9h ago"
-    },
-    {
-      "id": "4",
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "category": "Security",
-      "summary": "A zero-day remote code execution vulnerability has been discovered in Zoom's custom video codec, posing serious risks to users. Developers and security teams should prioritize updating their Zoom applications to mitigate potential exploitation.",
-      "sourceUrl": "https://mrbruh.com/zoom/",
-      "sourceName": "MrBruh",
+      "summary": "HashiCorp has released a critical security update addressing vulnerabilities in their CI systems, which could potentially expose sensitive data. Developers using HashiCorp tools are urged to apply these updates promptly to safeguard their projects.",
+      "sourceUrl": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "sourceName": "discuss.hashicorp.com",
       "timeAgo": "4h ago"
     },
     {
+      "id": "3",
+      "title": "Australia Post hacked, data of 5M customers accessed",
+      "category": "Security",
+      "summary": "Australia Post has confirmed a data breach affecting 5 million customers, raising concerns about cybersecurity in major organizations. This incident serves as a crucial reminder for developers to prioritize security measures in their applications.",
+      "sourceUrl": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+      "sourceName": "nine.com.au",
+      "timeAgo": "1h ago"
+    },
+    {
+      "id": "4",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "category": "Security",
+      "summary": "A serious vulnerability has been discovered in Linux kernels since version 4.11, allowing unprivileged users to hijack TCP ports. This issue necessitates immediate attention from developers to ensure their systems are secure against potential exploits.",
+      "sourceUrl": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "sourceName": "openwall.com",
+      "timeAgo": "20h ago"
+    },
+    {
       "id": "5",
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "title": "Nano Banana 3",
       "category": "AI & LLMs",
-      "summary": "A new AI-driven iterative solver for cloth simulation, called Neural Deformable Optimizer, has been introduced, enhancing the realism and efficiency of simulations. This advancement is particularly relevant for developers in gaming and animation industries seeking to improve visual fidelity.",
-      "sourceUrl": "https://zhoujingyu.com/nedo/",
-      "sourceName": "Zhou Jingyu",
-      "timeAgo": "3h ago"
+      "summary": "Google has introduced the Nano Banana 3 model, showcasing advancements in AI capabilities and performance. Developers should explore this model for its potential applications in various AI-driven projects.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "sourceName": "blog.google",
+      "timeAgo": "11m ago"
     }
   ]
 }
