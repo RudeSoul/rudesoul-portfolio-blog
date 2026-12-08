@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-07T17:38:21.903Z",
+  "lastUpdated": "2026-12-08T05:49:14.042Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "RCE Exploit in TeamViewer",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
       "category": "Security",
-      "summary": "A critical remote code execution vulnerability has been identified in TeamViewer, allowing attackers to execute arbitrary code on affected systems. Developers and engineers should prioritize updating their TeamViewer installations to mitigate potential security risks.",
-      "sourceUrl": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "sourceName": "TeamViewer",
-      "timeAgo": "6h ago"
-    },
-    {
-      "id": "2",
-      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-      "category": "Systems & Architecture",
-      "summary": "This research paper provides an in-depth analysis of the backhaul infrastructure used in residential proxy networks, highlighting performance bottlenecks and potential improvements. Understanding these systems is crucial for engineers working on network optimization and proxy services.",
-      "sourceUrl": "https://arxiv.org/abs/2612.07426",
-      "sourceName": "arXiv",
-      "timeAgo": "1h ago"
-    },
-    {
-      "id": "3",
-      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-      "category": "Systems & Architecture",
-      "summary": "A new project demonstrates the use of LoRa technology to establish a reliable communication network for an off-grid hut in the Alps. This showcases the potential of low-power wide-area networks for remote applications, which is valuable for engineers in IoT and rural connectivity.",
-      "sourceUrl": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-      "sourceName": "Jakob Maier",
-      "timeAgo": "6h ago"
-    },
-    {
-      "id": "4",
-      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-      "category": "Web Development",
-      "summary": "An innovative project has successfully compiled Android 17 to WebAssembly, allowing it to run directly in a browser tab on Linux. This development opens up new possibilities for web-based applications and cross-platform compatibility, which is essential for modern web engineers.",
-      "sourceUrl": "https://wasmdroid.dev/",
-      "sourceName": "Wasmdroid",
+      "summary": "A critical vulnerability has been identified in Linux kernels starting from version 4.11, allowing unprivileged users to hijack TCP ports. This flaw poses significant security risks for systems running affected kernels, making it crucial for developers and system administrators to apply patches promptly.",
+      "sourceUrl": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "sourceName": "OpenWall",
       "timeAgo": "8h ago"
     },
     {
+      "id": "2",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "category": "Security",
+      "summary": "A long-standing vulnerability in the Linux kernel allows attackers to bypass firewalls using specially crafted IPv6 packets. This discovery highlights the importance of regular security audits and updates in maintaining system integrity.",
+      "sourceUrl": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "sourceName": "Orca Security",
+      "timeAgo": "8h ago"
+    },
+    {
+      "id": "3",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "category": "AI & LLMs",
+      "summary": "Cohere has launched Transcribe 2, an open-weight speech recognition model that aims to democratize access to high-quality transcription technology. This development is significant for developers looking to integrate speech recognition into their applications without the constraints of proprietary systems.",
+      "sourceUrl": "https://cohere.com/blog/transcribe-2",
+      "sourceName": "Cohere",
+      "timeAgo": "9h ago"
+    },
+    {
+      "id": "4",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "category": "Security",
+      "summary": "A zero-day remote code execution vulnerability has been discovered in Zoom's custom video codec, posing serious risks to users. Developers and security teams should prioritize updating their Zoom applications to mitigate potential exploitation.",
+      "sourceUrl": "https://mrbruh.com/zoom/",
+      "sourceName": "MrBruh",
+      "timeAgo": "4h ago"
+    },
+    {
       "id": "5",
-      "title": "GitHub needs collective moderation primitives",
-      "category": "Open Source",
-      "summary": "A new blog post argues for the implementation of collective moderation features on GitHub to enhance community governance and content management. This is particularly relevant for open source developers looking to improve collaboration and maintain project integrity.",
-      "sourceUrl": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-      "sourceName": "Yossarian",
-      "timeAgo": "43m ago"
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "category": "AI & LLMs",
+      "summary": "A new AI-driven iterative solver for cloth simulation, called Neural Deformable Optimizer, has been introduced, enhancing the realism and efficiency of simulations. This advancement is particularly relevant for developers in gaming and animation industries seeking to improve visual fidelity.",
+      "sourceUrl": "https://zhoujingyu.com/nedo/",
+      "sourceName": "Zhou Jingyu",
+      "timeAgo": "3h ago"
     }
   ]
 }
