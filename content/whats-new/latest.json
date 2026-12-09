@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-09T02:56:29.732Z",
+  "lastUpdated": "2026-12-09T19:29:40.424Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Google Unveils Nano Banana 3: A Leap in AI Model Performance",
+      "title": "Theta – A foundation model trained on neural network weights directly",
       "category": "AI & LLMs",
-      "summary": "Google has introduced Nano Banana 3, a new AI model that significantly enhances performance metrics across various tasks. Developers and engineers should explore its capabilities for potential integration into their applications.",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "sourceName": "Google",
-      "timeAgo": "9h ago"
+      "summary": "Theta introduces a novel foundation model that is trained directly on neural network weights, potentially revolutionizing how machine learning models are developed and optimized. This advancement could lead to more efficient training processes and improved model performance, making it a significant development for AI engineers.",
+      "sourceUrl": "https://weightspacelabs.ai/theta/",
+      "sourceName": "WeightSpace Labs",
+      "timeAgo": "4h ago"
     },
     {
       "id": "2",
-      "title": "Debate Over LLM Usage Restrictions in Cryptography Research",
-      "category": "AI & LLMs",
-      "summary": "A new essay argues that imposing restrictions on LLM usage for cryptography research could stifle innovation and hinder advancements in the field. Engineers and researchers in cryptography should consider the implications of such restrictions on their work.",
-      "sourceUrl": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "sourceName": "University of Michigan",
-      "timeAgo": "6h ago"
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "category": "Security",
+      "summary": "HashiCorp has reported unauthorized access to its HCP Terraform service, raising concerns about security vulnerabilities in cloud infrastructure management. Developers using Terraform should review their security practices and stay informed about potential risks to their deployments.",
+      "sourceUrl": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "sourceName": "HashiCorp",
+      "timeAgo": "2h ago"
     },
     {
       "id": "3",
-      "title": "Niantic Introduces Vega: A New Spatial Computing Platform",
-      "category": "Web Development",
-      "summary": "Niantic has launched Vega, a spatial computing platform designed to enhance user interaction with augmented reality experiences. Web developers should take note of its potential for creating immersive applications.",
-      "sourceUrl": "https://www.nianticspatial.com/blog/vega",
-      "sourceName": "Niantic",
-      "timeAgo": "7h ago"
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "category": "AI & LLMs",
+      "summary": "Anthropic is taking measures to prevent its Claude AI model from being utilized in security breaches, highlighting the ethical considerations surrounding AI deployment in sensitive areas. This move underscores the importance of responsible AI usage and the need for developers to consider the implications of their technologies.",
+      "sourceUrl": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "sourceName": "BBC",
+      "timeAgo": "2h ago"
     },
     {
       "id": "4",
-      "title": "Cloudflare CLI 1.0 Now Generally Available",
-      "category": "Web Development",
-      "summary": "Cloudflare has announced the general availability of its CLI tool, enabling developers to manage their Cloudflare services more efficiently. This tool is essential for developers looking to streamline their workflows and enhance productivity.",
-      "sourceUrl": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-      "sourceName": "Cloudflare",
-      "timeAgo": "6h ago"
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "category": "Open Source",
+      "summary": "Anneal is a new tool that enables formal verification of Rust programs using Lean 4, enhancing the reliability and safety of Rust applications. This development is crucial for engineers working on systems where correctness is paramount, such as in safety-critical software.",
+      "sourceUrl": "https://github.com/google/anneal",
+      "sourceName": "GitHub",
+      "timeAgo": "15h ago"
     },
     {
       "id": "5",
-      "title": "Security Update for HashiCorp CI Systems Released",
+      "title": "The internet needs new locks. Don't let NSA pick them",
       "category": "Security",
-      "summary": "HashiCorp has issued a security update addressing vulnerabilities in its CI systems, emphasizing the importance of maintaining secure development environments. Engineers using HashiCorp tools should prioritize this update to safeguard their projects.",
-      "sourceUrl": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "sourceName": "HashiCorp",
-      "timeAgo": "13h ago"
+      "summary": "A call to action for improved internet security measures to prevent unauthorized surveillance, particularly by agencies like the NSA. This discussion is vital for developers and engineers focused on enhancing privacy and security in their applications and systems.",
+      "sourceUrl": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "sourceName": "Soghoian.net",
+      "timeAgo": "1h ago"
     }
   ]
 }
