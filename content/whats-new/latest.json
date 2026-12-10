@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-09T19:29:40.424Z",
+  "lastUpdated": "2026-12-10T21:27:44.941Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "category": "AI & LLMs",
-      "summary": "Theta introduces a novel foundation model that is trained directly on neural network weights, potentially revolutionizing how machine learning models are developed and optimized. This advancement could lead to more efficient training processes and improved model performance, making it a significant development for AI engineers.",
-      "sourceUrl": "https://weightspacelabs.ai/theta/",
-      "sourceName": "WeightSpace Labs",
-      "timeAgo": "4h ago"
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "category": "Open Source",
+      "summary": "A bug in GitHub Sponsors resulted in a $1,000 fee being charged on a $1,000 donation, raising concerns about the platform's fee structure. This incident highlights the importance of transparency and reliability in open-source funding mechanisms.",
+      "sourceUrl": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "sourceName": "Hyperknot",
+      "timeAgo": "9h ago"
     },
     {
       "id": "2",
-      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-      "category": "Security",
-      "summary": "HashiCorp has reported unauthorized access to its HCP Terraform service, raising concerns about security vulnerabilities in cloud infrastructure management. Developers using Terraform should review their security practices and stay informed about potential risks to their deployments.",
-      "sourceUrl": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-      "sourceName": "HashiCorp",
-      "timeAgo": "2h ago"
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "category": "Web Development",
+      "summary": "A new Danish social network has achieved its two-year user target within just two days of launch, indicating a strong demand for alternatives to mainstream social media platforms. This development could inspire similar initiatives globally.",
+      "sourceUrl": "https://maccus.fr/en/theta-danish-social-network/",
+      "sourceName": "Maccus",
+      "timeAgo": "10h ago"
     },
     {
       "id": "3",
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "title": "Gemini Transcribe 1",
       "category": "AI & LLMs",
-      "summary": "Anthropic is taking measures to prevent its Claude AI model from being utilized in security breaches, highlighting the ethical considerations surrounding AI deployment in sensitive areas. This move underscores the importance of responsible AI usage and the need for developers to consider the implications of their technologies.",
-      "sourceUrl": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "sourceName": "BBC",
-      "timeAgo": "2h ago"
+      "summary": "Google's Gemini Transcribe 1 has been released, showcasing advancements in AI transcription capabilities. This tool could significantly enhance productivity for developers and engineers who rely on accurate transcriptions of meetings and discussions.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "sourceName": "Google",
+      "timeAgo": "4h ago"
     },
     {
       "id": "4",
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "title": "Grafana introduces open-weight models for Observability",
       "category": "Open Source",
-      "summary": "Anneal is a new tool that enables formal verification of Rust programs using Lean 4, enhancing the reliability and safety of Rust applications. This development is crucial for engineers working on systems where correctness is paramount, such as in safety-critical software.",
-      "sourceUrl": "https://github.com/google/anneal",
-      "sourceName": "GitHub",
-      "timeAgo": "15h ago"
+      "summary": "Grafana has launched open-weight models aimed at improving observability in software systems. This initiative is crucial for developers looking to enhance monitoring and performance analysis in their applications.",
+      "sourceUrl": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "sourceName": "Grafana",
+      "timeAgo": "1h ago"
     },
     {
       "id": "5",
-      "title": "The internet needs new locks. Don't let NSA pick them",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
       "category": "Security",
-      "summary": "A call to action for improved internet security measures to prevent unauthorized surveillance, particularly by agencies like the NSA. This discussion is vital for developers and engineers focused on enhancing privacy and security in their applications and systems.",
-      "sourceUrl": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "sourceName": "Soghoian.net",
-      "timeAgo": "1h ago"
+      "summary": "Cloudflare has announced the withdrawal of its 1.1.1.1 DNS service from Belgium due to regulatory pressures, raising concerns about internet freedom and privacy. This situation underscores the challenges tech companies face in balancing compliance with user rights.",
+      "sourceUrl": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "sourceName": "Cloudflare",
+      "timeAgo": "11h ago"
     }
   ]
 }
