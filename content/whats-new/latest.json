@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-10T21:27:44.941Z",
+  "lastUpdated": "2026-12-11T22:29:25.727Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "category": "Open Source",
-      "summary": "A bug in GitHub Sponsors resulted in a $1,000 fee being charged on a $1,000 donation, raising concerns about the platform's fee structure. This incident highlights the importance of transparency and reliability in open-source funding mechanisms.",
-      "sourceUrl": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "sourceName": "Hyperknot",
-      "timeAgo": "9h ago"
+      "title": "OpenAI Introduces GPT-6.3 Astra",
+      "category": "AI & LLMs",
+      "summary": "OpenAI has unveiled GPT-6.3 Astra, a new language model that reportedly performs just one point lower than Claude Fable 5.2 while being approximately four times more cost-effective per task. This development is significant for developers looking for powerful yet affordable AI solutions.",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "sourceName": "OpenAI",
+      "timeAgo": "3h ago"
     },
     {
       "id": "2",
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "category": "Web Development",
-      "summary": "A new Danish social network has achieved its two-year user target within just two days of launch, indicating a strong demand for alternatives to mainstream social media platforms. This development could inspire similar initiatives globally.",
-      "sourceUrl": "https://maccus.fr/en/theta-danish-social-network/",
-      "sourceName": "Maccus",
-      "timeAgo": "10h ago"
+      "title": "OpenFace Launches as a Permanent Archive for AI Models",
+      "category": "Open Source",
+      "summary": "OpenFace has launched as a permanent archive for open-source AI models, providing a centralized repository for developers to access and contribute to various AI projects. This initiative aims to enhance collaboration and accessibility in the AI community.",
+      "sourceUrl": "https://openface.co/",
+      "sourceName": "OpenFace",
+      "timeAgo": "13h ago"
     },
     {
       "id": "3",
-      "title": "Gemini Transcribe 1",
+      "title": "Evolution Strategies at Scale for LLM Fine-Tuning",
       "category": "AI & LLMs",
-      "summary": "Google's Gemini Transcribe 1 has been released, showcasing advancements in AI transcription capabilities. This tool could significantly enhance productivity for developers and engineers who rely on accurate transcriptions of meetings and discussions.",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "sourceName": "Google",
-      "timeAgo": "4h ago"
+      "summary": "A new research paper discusses the application of evolution strategies for fine-tuning large language models beyond traditional reinforcement learning methods. This approach could lead to more efficient and effective training processes for AI developers.",
+      "sourceUrl": "https://arxiv.org/abs/2509.24372",
+      "sourceName": "arXiv",
+      "timeAgo": "5h ago"
     },
     {
       "id": "4",
-      "title": "Grafana introduces open-weight models for Observability",
-      "category": "Open Source",
-      "summary": "Grafana has launched open-weight models aimed at improving observability in software systems. This initiative is crucial for developers looking to enhance monitoring and performance analysis in their applications.",
-      "sourceUrl": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "sourceName": "Grafana",
-      "timeAgo": "1h ago"
+      "title": "RISC-V ISA Manuals Ratified as International Standards",
+      "category": "Systems & Architecture",
+      "summary": "The RISC-V ISA manuals have been ratified as ISO/IEC 26791 international standards, marking a significant milestone for the RISC-V community and its adoption in the industry. This standardization will facilitate broader implementation and collaboration across hardware development.",
+      "sourceUrl": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "sourceName": "RISC-V",
+      "timeAgo": "4h ago"
     },
     {
       "id": "5",
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "category": "Security",
-      "summary": "Cloudflare has announced the withdrawal of its 1.1.1.1 DNS service from Belgium due to regulatory pressures, raising concerns about internet freedom and privacy. This situation underscores the challenges tech companies face in balancing compliance with user rights.",
-      "sourceUrl": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "sourceName": "Cloudflare",
-      "timeAgo": "11h ago"
+      "title": "Jank Programming Language Renamed to ClojureNative",
+      "category": "Web Development",
+      "summary": "The programming language Jank has been officially renamed to ClojureNative, reflecting its focus on native execution for Clojure applications. This change is important for developers looking to leverage Clojure's capabilities in a more efficient manner.",
+      "sourceUrl": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "sourceName": "Jank Language",
+      "timeAgo": "3h ago"
     }
   ]
 }
