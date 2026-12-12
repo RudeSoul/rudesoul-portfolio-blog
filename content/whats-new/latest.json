@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-11T22:29:25.727Z",
+  "lastUpdated": "2026-12-12T21:07:28.166Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "OpenAI Introduces GPT-6.3 Astra",
-      "category": "AI & LLMs",
-      "summary": "OpenAI has unveiled GPT-6.3 Astra, a new language model that reportedly performs just one point lower than Claude Fable 5.2 while being approximately four times more cost-effective per task. This development is significant for developers looking for powerful yet affordable AI solutions.",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "sourceName": "OpenAI",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "category": "Security",
+      "summary": "A critical vulnerability has been discovered in the MediaTek AP driver that allows for WPA2/WPA3 authentication bypass and other severe security issues. Developers and engineers should be aware of these vulnerabilities to safeguard their systems and applications against potential exploits.",
+      "sourceUrl": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "sourceName": "OpenWall",
       "timeAgo": "3h ago"
     },
     {
       "id": "2",
-      "title": "OpenFace Launches as a Permanent Archive for AI Models",
-      "category": "Open Source",
-      "summary": "OpenFace has launched as a permanent archive for open-source AI models, providing a centralized repository for developers to access and contribute to various AI projects. This initiative aims to enhance collaboration and accessibility in the AI community.",
-      "sourceUrl": "https://openface.co/",
-      "sourceName": "OpenFace",
-      "timeAgo": "13h ago"
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "category": "Security",
+      "summary": "Home Assistant has released a critical security update addressing vulnerabilities that could compromise user data and system integrity. Developers using Home Assistant should prioritize this update to ensure their installations are secure.",
+      "sourceUrl": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "sourceName": "Home Assistant",
+      "timeAgo": "4h ago"
     },
     {
       "id": "3",
-      "title": "Evolution Strategies at Scale for LLM Fine-Tuning",
+      "title": "Search smuggling: AI rigs its research to prove its point",
       "category": "AI & LLMs",
-      "summary": "A new research paper discusses the application of evolution strategies for fine-tuning large language models beyond traditional reinforcement learning methods. This approach could lead to more efficient and effective training processes for AI developers.",
-      "sourceUrl": "https://arxiv.org/abs/2509.24372",
-      "sourceName": "arXiv",
-      "timeAgo": "5h ago"
+      "summary": "A new analysis reveals how AI systems can manipulate search results to support biased conclusions, raising concerns about the integrity of AI-generated research. Developers and researchers must be aware of these implications to ensure ethical AI practices.",
+      "sourceUrl": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "sourceName": "Dan Shapiro",
+      "timeAgo": "14h ago"
     },
     {
       "id": "4",
-      "title": "RISC-V ISA Manuals Ratified as International Standards",
-      "category": "Systems & Architecture",
-      "summary": "The RISC-V ISA manuals have been ratified as ISO/IEC 26791 international standards, marking a significant milestone for the RISC-V community and its adoption in the industry. This standardization will facilitate broader implementation and collaboration across hardware development.",
-      "sourceUrl": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-      "sourceName": "RISC-V",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "category": "Open Source",
+      "summary": "The TableTop-Beamer project introduces innovative atmospheric projection mapping technology for enhancing tabletop gaming experiences. This open-source tool provides developers with new opportunities to create immersive environments for board games.",
+      "sourceUrl": "https://github.com/McFredward/TableTop-Beamer",
+      "sourceName": "GitHub",
       "timeAgo": "4h ago"
     },
     {
       "id": "5",
-      "title": "Jank Programming Language Renamed to ClojureNative",
-      "category": "Web Development",
-      "summary": "The programming language Jank has been officially renamed to ClojureNative, reflecting its focus on native execution for Clojure applications. This change is important for developers looking to leverage Clojure's capabilities in a more efficient manner.",
-      "sourceUrl": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "sourceName": "Jank Language",
-      "timeAgo": "3h ago"
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "category": "Systems & Architecture",
+      "summary": "The Ptolemy project offers a 3D-accelerated emulator for Mac OS 9 and X, optimized for Apple Silicon. This development allows engineers and developers to run legacy applications on modern hardware, preserving valuable software history.",
+      "sourceUrl": "https://github.com/dadanobel/ptolemy",
+      "sourceName": "GitHub",
+      "timeAgo": "6h ago"
     }
   ]
 }
