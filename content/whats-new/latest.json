@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-13T20:27:12.994Z",
+  "lastUpdated": "2026-12-14T23:36:24.735Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "title": "OpenAI Introduces Skydive: A New AI Development Framework",
       "category": "AI & LLMs",
-      "summary": "A recent study reveals that AI-generated content is now equivalent to the entire public internet produced every 15 days. This rapid output raises important questions about content quality, originality, and the implications for developers and content creators.",
-      "sourceUrl": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "sourceName": "sid.ai",
-      "timeAgo": "1h ago"
+      "summary": "OpenAI has launched Skydive, a new framework designed to streamline AI development processes. This tool aims to enhance productivity for developers by simplifying the integration of AI capabilities into applications.",
+      "sourceUrl": "https://openai.com/index/meet-skydive/",
+      "sourceName": "OpenAI",
+      "timeAgo": "4h ago"
     },
     {
       "id": "2",
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "title": "DeepSeek Releases Version 4.1 with Enhanced Features",
       "category": "Open Source",
-      "summary": "Gravity Linux has released a version compatible with M4 Macs, featuring Vulkan 1.4 support, paving the way for enhanced graphics performance on these devices. This development is crucial for developers looking to leverage Linux on Apple's latest hardware.",
-      "sourceUrl": "https://gravitylinux.org/blog/m4-release/",
-      "sourceName": "gravitylinux.org",
-      "timeAgo": "47m ago"
+      "summary": "DeepSeek has rolled out version 4.1, introducing significant updates and features that improve its functionality for developers. This release is crucial for those utilizing DeepSeek in their projects, enhancing performance and usability.",
+      "sourceUrl": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "sourceName": "DeepSeek",
+      "timeAgo": "10h ago"
     },
     {
       "id": "3",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "title": "MacBooks Vulnerable: Keystrokes Read via Motion Sensors",
       "category": "Security",
-      "summary": "An AI agent has successfully cracked the HDCP 2.x encryption used in HDMI connections by utilizing private keys from 303 different monitor models. This breakthrough poses significant implications for digital rights management and security in media streaming.",
-      "sourceUrl": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "sourceName": "mlq.ai",
-      "timeAgo": "23h ago"
+      "summary": "A new vulnerability has been discovered that allows MacBooks to read keystrokes through built-in motion sensors. This raises significant security concerns for developers and users alike regarding data privacy.",
+      "sourceUrl": "https://github.com/ds-kimi/keytremor",
+      "sourceName": "GitHub",
+      "timeAgo": "2h ago"
     },
     {
       "id": "4",
-      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "title": "Technical Review Process at Oxide: Insights and Improvements",
       "category": "Systems & Architecture",
-      "summary": "Researchers have developed an engineered fabric that can cool the skin by up to 12°C, which could revolutionize clothing design for extreme conditions. This innovation is particularly relevant for engineers and designers working in materials science and wearable technology.",
-      "sourceUrl": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "sourceName": "kaust.edu.sa",
-      "timeAgo": "8h ago"
+      "summary": "Oxide has published a detailed technical review outlining their processes and improvements in system architecture. This review is essential for engineers looking to enhance their understanding of effective technical practices.",
+      "sourceUrl": "https://rfd.shared.oxide.computer/rfd/0801",
+      "sourceName": "Oxide",
+      "timeAgo": "4h ago"
     },
     {
       "id": "5",
-      "title": "Rust Needs to Decentralize",
-      "category": "Open Source",
-      "summary": "A new discussion highlights the need for the Rust programming language community to decentralize its governance and decision-making processes. This shift could empower more contributors and enhance the language's growth and adaptability in the open-source ecosystem.",
-      "sourceUrl": "https://jyn.dev/rust-needs-to-decentralize/",
-      "sourceName": "jyn.dev",
-      "timeAgo": "4h ago"
+      "title": "Google's Gemini Agent: A New Tool for AI Interaction",
+      "category": "AI & LLMs",
+      "summary": "Google has unveiled the Gemini Agent, a tool designed to facilitate interactions between AI systems. This development is significant for engineers working on AI integration and interoperability.",
+      "sourceUrl": "https://gemini.google/overview/agent/",
+      "sourceName": "Google",
+      "timeAgo": "6h ago"
     }
   ]
 }
