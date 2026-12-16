@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-16T01:38:49.575Z",
+  "lastUpdated": "2026-12-16T16:21:31.595Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "An Open Letter and Public Petition to the United States Congress",
-      "category": "Open Source",
-      "summary": "A public petition has been launched urging the U.S. Congress to protect open models in AI, emphasizing their importance for innovation and accessibility. Developers and engineers should care as this could influence future regulations and support for open-source AI initiatives.",
-      "sourceUrl": "https://openintelligence.foundation/protect-open-models/",
-      "sourceName": "openintelligence.foundation",
-      "timeAgo": "1h ago"
+      "title": "Google Unveils Gemini Titanium for Cyber Defense",
+      "category": "AI & LLMs",
+      "summary": "Google has introduced Gemini Titanium, a new AI model designed specifically for enhancing cyber defense capabilities. This development is significant for engineers and developers focused on cybersecurity, as it promises to improve threat detection and response times.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "sourceName": "Google Blog",
+      "timeAgo": "17m ago"
     },
     {
       "id": "2",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "category": "Security",
-      "summary": "A security researcher has publicly disclosed a zero-day vulnerability in iOS after receiving no response from Apple regarding the issue. This incident highlights the critical need for timely communication between security researchers and companies to protect users.",
-      "sourceUrl": "https://github.com/lostfnm/hotd0g",
-      "sourceName": "GitHub",
-      "timeAgo": "9h ago"
+      "title": "Micron and Apple Expand Partnership with American-Made Memory",
+      "category": "Systems & Architecture",
+      "summary": "Micron Technology and Apple have announced an expansion of their partnership to produce American-made memory chips. This move is crucial for developers and engineers as it emphasizes the importance of local supply chains in technology manufacturing.",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "sourceName": "Apple Newsroom",
+      "timeAgo": "1h ago"
     },
     {
       "id": "3",
-      "title": "OpenPilot 1.0 Released",
-      "category": "AI & LLMs",
-      "summary": "Comma.ai has released OpenPilot 1.0, a significant update to its open-source driving software that enhances vehicle autonomy. This development is crucial for engineers working on autonomous systems and those interested in open-source automotive technologies.",
-      "sourceUrl": "https://blog.comma.ai/openpilot1.0/",
-      "sourceName": "comma.ai",
-      "timeAgo": "6h ago"
+      "title": "Opensky: Open-Source Alternative to OpenAI Skydive Released",
+      "category": "Open Source",
+      "summary": "A new open-source project named Opensky has been launched as an alternative to OpenAI's Skydive, providing developers with more options for AI model training and experimentation. This is a significant development for the open-source community, promoting collaboration and innovation.",
+      "sourceUrl": "https://github.com/saadkamal/opensky",
+      "sourceName": "GitHub",
+      "timeAgo": "1h ago"
     },
     {
       "id": "4",
-      "title": "Go Contributions in the LLM Era",
-      "category": "Web Development",
-      "summary": "The Go programming language community has published insights on how contributions are evolving in the context of large language models (LLMs). This is important for developers as it reflects the changing landscape of programming practices and the integration of AI into software development.",
-      "sourceUrl": "https://go.dev/blog/llm-era",
-      "sourceName": "Go.dev",
-      "timeAgo": "10h ago"
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "category": "Systems & Architecture",
+      "summary": "A new research paper discusses the decoupling of the Unix dynamic linker from the C library, which could lead to improved performance and flexibility in system architecture. This is an important consideration for systems engineers looking to optimize application performance.",
+      "sourceUrl": "https://arxiv.org/abs/2612.23815",
+      "sourceName": "arXiv",
+      "timeAgo": "2h ago"
     },
     {
       "id": "5",
-      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "category": "Systems & Architecture",
-      "summary": "Fibmalloc has been introduced as a new memory allocator that claims to be the fastest for general-purpose use. This development is significant for systems engineers and developers focused on performance optimization in software applications.",
-      "sourceUrl": "https://github.com/rfgplk/fibmalloc",
-      "sourceName": "GitHub",
-      "timeAgo": "8h ago"
+      "title": "Real-Time Volumetric Clouds Rendered in WebGL 2",
+      "category": "Web Development",
+      "summary": "A new project demonstrates the rendering of volumetric clouds in real-time using WebGL 2, showcasing advanced graphical capabilities directly in the browser. This is a significant advancement for web developers interested in enhancing visual experiences in web applications.",
+      "sourceUrl": "https://cloud-lab-lovis.vercel.app",
+      "sourceName": "Cloud Lab",
+      "timeAgo": "6h ago"
     }
   ]
 }
