@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-16T16:21:31.595Z",
+  "lastUpdated": "2026-12-16T23:36:37.029Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Google Unveils Gemini Titanium for Cyber Defense",
-      "category": "AI & LLMs",
-      "summary": "Google has introduced Gemini Titanium, a new AI model designed specifically for enhancing cyber defense capabilities. This development is significant for engineers and developers focused on cybersecurity, as it promises to improve threat detection and response times.",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "sourceName": "Google Blog",
-      "timeAgo": "17m ago"
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "category": "Security",
+      "summary": "Redis has reported a significant security breach involving the theft of backups from 26 customer databases, totaling 8.4 MB. This incident raises critical concerns about data security practices and the need for enhanced protective measures in cloud services.",
+      "sourceUrl": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "sourceName": "Redis",
+      "timeAgo": "4h ago"
     },
     {
       "id": "2",
-      "title": "Micron and Apple Expand Partnership with American-Made Memory",
-      "category": "Systems & Architecture",
-      "summary": "Micron Technology and Apple have announced an expansion of their partnership to produce American-made memory chips. This move is crucial for developers and engineers as it emphasizes the importance of local supply chains in technology manufacturing.",
-      "sourceUrl": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "sourceName": "Apple Newsroom",
-      "timeAgo": "1h ago"
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "category": "AI & LLMs",
+      "summary": "Google has unveiled the Gemini Live 1 and Gemini Live Duplex 1 models, which enhance real-time AI capabilities for more interactive and dynamic user experiences. Developers should explore these advancements to leverage improved conversational AI in their applications.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "sourceName": "Google",
+      "timeAgo": "3h ago"
     },
     {
       "id": "3",
-      "title": "Opensky: Open-Source Alternative to OpenAI Skydive Released",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "category": "Open Source",
-      "summary": "A new open-source project named Opensky has been launched as an alternative to OpenAI's Skydive, providing developers with more options for AI model training and experimentation. This is a significant development for the open-source community, promoting collaboration and innovation.",
+      "summary": "The release of Opensky provides an open-source alternative to OpenAI's Skydive, enabling developers to explore AI capabilities without proprietary constraints. This initiative fosters innovation and collaboration within the AI community.",
       "sourceUrl": "https://github.com/saadkamal/opensky",
       "sourceName": "GitHub",
-      "timeAgo": "1h ago"
+      "timeAgo": "8h ago"
     },
     {
       "id": "4",
-      "title": "Decoupling the Unix Dynamic Linker from the C Library",
-      "category": "Systems & Architecture",
-      "summary": "A new research paper discusses the decoupling of the Unix dynamic linker from the C library, which could lead to improved performance and flexibility in system architecture. This is an important consideration for systems engineers looking to optimize application performance.",
-      "sourceUrl": "https://arxiv.org/abs/2612.23815",
-      "sourceName": "arXiv",
-      "timeAgo": "2h ago"
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "category": "Security",
+      "summary": "A critical vulnerability in iOS has been identified where the 'Don't Allow' permission does not effectively prevent apps from accessing the camera. This flaw highlights the importance of rigorous security audits in mobile application development.",
+      "sourceUrl": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "sourceName": "DBG",
+      "timeAgo": "4h ago"
     },
     {
       "id": "5",
-      "title": "Real-Time Volumetric Clouds Rendered in WebGL 2",
-      "category": "Web Development",
-      "summary": "A new project demonstrates the rendering of volumetric clouds in real-time using WebGL 2, showcasing advanced graphical capabilities directly in the browser. This is a significant advancement for web developers interested in enhancing visual experiences in web applications.",
-      "sourceUrl": "https://cloud-lab-lovis.vercel.app",
-      "sourceName": "Cloud Lab",
-      "timeAgo": "6h ago"
+      "title": "AI undermines decades of research on effective problem solving",
+      "category": "AI & LLMs",
+      "summary": "Recent findings suggest that AI technologies may be challenging long-established principles of effective problem-solving, prompting a reevaluation of methodologies in both education and industry. Developers and engineers should consider the implications of AI on traditional problem-solving frameworks.",
+      "sourceUrl": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "sourceName": "Fast.ai",
+      "timeAgo": "7h ago"
     }
   ]
 }
