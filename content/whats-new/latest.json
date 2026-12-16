@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-14T23:36:24.735Z",
+  "lastUpdated": "2026-12-16T01:38:49.575Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "OpenAI Introduces Skydive: A New AI Development Framework",
-      "category": "AI & LLMs",
-      "summary": "OpenAI has launched Skydive, a new framework designed to streamline AI development processes. This tool aims to enhance productivity for developers by simplifying the integration of AI capabilities into applications.",
-      "sourceUrl": "https://openai.com/index/meet-skydive/",
-      "sourceName": "OpenAI",
-      "timeAgo": "4h ago"
+      "title": "An Open Letter and Public Petition to the United States Congress",
+      "category": "Open Source",
+      "summary": "A public petition has been launched urging the U.S. Congress to protect open models in AI, emphasizing their importance for innovation and accessibility. Developers and engineers should care as this could influence future regulations and support for open-source AI initiatives.",
+      "sourceUrl": "https://openintelligence.foundation/protect-open-models/",
+      "sourceName": "openintelligence.foundation",
+      "timeAgo": "1h ago"
     },
     {
       "id": "2",
-      "title": "DeepSeek Releases Version 4.1 with Enhanced Features",
-      "category": "Open Source",
-      "summary": "DeepSeek has rolled out version 4.1, introducing significant updates and features that improve its functionality for developers. This release is crucial for those utilizing DeepSeek in their projects, enhancing performance and usability.",
-      "sourceUrl": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "sourceName": "DeepSeek",
-      "timeAgo": "10h ago"
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "category": "Security",
+      "summary": "A security researcher has publicly disclosed a zero-day vulnerability in iOS after receiving no response from Apple regarding the issue. This incident highlights the critical need for timely communication between security researchers and companies to protect users.",
+      "sourceUrl": "https://github.com/lostfnm/hotd0g",
+      "sourceName": "GitHub",
+      "timeAgo": "9h ago"
     },
     {
       "id": "3",
-      "title": "MacBooks Vulnerable: Keystrokes Read via Motion Sensors",
-      "category": "Security",
-      "summary": "A new vulnerability has been discovered that allows MacBooks to read keystrokes through built-in motion sensors. This raises significant security concerns for developers and users alike regarding data privacy.",
-      "sourceUrl": "https://github.com/ds-kimi/keytremor",
-      "sourceName": "GitHub",
-      "timeAgo": "2h ago"
+      "title": "OpenPilot 1.0 Released",
+      "category": "AI & LLMs",
+      "summary": "Comma.ai has released OpenPilot 1.0, a significant update to its open-source driving software that enhances vehicle autonomy. This development is crucial for engineers working on autonomous systems and those interested in open-source automotive technologies.",
+      "sourceUrl": "https://blog.comma.ai/openpilot1.0/",
+      "sourceName": "comma.ai",
+      "timeAgo": "6h ago"
     },
     {
       "id": "4",
-      "title": "Technical Review Process at Oxide: Insights and Improvements",
-      "category": "Systems & Architecture",
-      "summary": "Oxide has published a detailed technical review outlining their processes and improvements in system architecture. This review is essential for engineers looking to enhance their understanding of effective technical practices.",
-      "sourceUrl": "https://rfd.shared.oxide.computer/rfd/0801",
-      "sourceName": "Oxide",
-      "timeAgo": "4h ago"
+      "title": "Go Contributions in the LLM Era",
+      "category": "Web Development",
+      "summary": "The Go programming language community has published insights on how contributions are evolving in the context of large language models (LLMs). This is important for developers as it reflects the changing landscape of programming practices and the integration of AI into software development.",
+      "sourceUrl": "https://go.dev/blog/llm-era",
+      "sourceName": "Go.dev",
+      "timeAgo": "10h ago"
     },
     {
       "id": "5",
-      "title": "Google's Gemini Agent: A New Tool for AI Interaction",
-      "category": "AI & LLMs",
-      "summary": "Google has unveiled the Gemini Agent, a tool designed to facilitate interactions between AI systems. This development is significant for engineers working on AI integration and interoperability.",
-      "sourceUrl": "https://gemini.google/overview/agent/",
-      "sourceName": "Google",
-      "timeAgo": "6h ago"
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "category": "Systems & Architecture",
+      "summary": "Fibmalloc has been introduced as a new memory allocator that claims to be the fastest for general-purpose use. This development is significant for systems engineers and developers focused on performance optimization in software applications.",
+      "sourceUrl": "https://github.com/rfgplk/fibmalloc",
+      "sourceName": "GitHub",
+      "timeAgo": "8h ago"
     }
   ]
 }
