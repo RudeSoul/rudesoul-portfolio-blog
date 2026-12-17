@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T23:36:37.029Z",
+  "lastUpdated": "2026-12-17T11:57:48.654Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
@@ -7,46 +7,46 @@
       "id": "1",
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
       "category": "Security",
-      "summary": "Redis has reported a significant security breach involving the theft of backups from 26 customer databases, totaling 8.4 MB. This incident raises critical concerns about data security practices and the need for enhanced protective measures in cloud services.",
+      "summary": "Redis has reported a significant security breach involving the unauthorized access of backups from 26 customer databases. Developers and engineers should be aware of this incident to assess their own security measures and the potential impact on their applications.",
       "sourceUrl": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
       "sourceName": "Redis",
-      "timeAgo": "4h ago"
+      "timeAgo": "17h ago"
     },
     {
       "id": "2",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "category": "AI & LLMs",
-      "summary": "Google has unveiled the Gemini Live 1 and Gemini Live Duplex 1 models, which enhance real-time AI capabilities for more interactive and dynamic user experiences. Developers should explore these advancements to leverage improved conversational AI in their applications.",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "sourceName": "Google",
-      "timeAgo": "3h ago"
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "category": "Security",
+      "summary": "A newly discovered vulnerability allows privilege escalation on all Linux kernels from version 4.20 onwards. This is critical for system administrators and developers to patch their systems to prevent unauthorized access.",
+      "sourceUrl": "https://seclists.org/oss-sec/2026/q4/1214",
+      "sourceName": "OSS-Sec",
+      "timeAgo": "11h ago"
     },
     {
       "id": "3",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "category": "Open Source",
-      "summary": "The release of Opensky provides an open-source alternative to OpenAI's Skydive, enabling developers to explore AI capabilities without proprietary constraints. This initiative fosters innovation and collaboration within the AI community.",
-      "sourceUrl": "https://github.com/saadkamal/opensky",
-      "sourceName": "GitHub",
-      "timeAgo": "8h ago"
+      "title": "Upcoming Critical PHP Security Release",
+      "category": "Security",
+      "summary": "The PHP development team has announced an upcoming critical security release aimed at addressing vulnerabilities in the language. Developers using PHP should stay updated to ensure their applications remain secure.",
+      "sourceUrl": "https://www.php.net/archive/2026.php",
+      "sourceName": "PHP",
+      "timeAgo": "16h ago"
     },
     {
       "id": "4",
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "category": "Security",
-      "summary": "A critical vulnerability in iOS has been identified where the 'Don't Allow' permission does not effectively prevent apps from accessing the camera. This flaw highlights the importance of rigorous security audits in mobile application development.",
-      "sourceUrl": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "sourceName": "DBG",
-      "timeAgo": "4h ago"
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "category": "Open Source",
+      "summary": "A new open-source project named Opensky has been launched as an alternative to OpenAI's Skydive, providing developers with tools for building AI applications. This initiative is significant for those looking to explore AI development without proprietary constraints.",
+      "sourceUrl": "https://github.com/saadkamal/opensky",
+      "sourceName": "GitHub",
+      "timeAgo": "20h ago"
     },
     {
       "id": "5",
       "title": "AI undermines decades of research on effective problem solving",
       "category": "AI & LLMs",
-      "summary": "Recent findings suggest that AI technologies may be challenging long-established principles of effective problem-solving, prompting a reevaluation of methodologies in both education and industry. Developers and engineers should consider the implications of AI on traditional problem-solving frameworks.",
+      "summary": "Recent findings suggest that AI technologies may challenge long-standing research on effective problem-solving strategies. This development is crucial for researchers and practitioners in AI to reconsider the implications of AI on cognitive processes.",
       "sourceUrl": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "sourceName": "Fast.ai",
-      "timeAgo": "7h ago"
+      "timeAgo": "19h ago"
     }
   ]
 }
