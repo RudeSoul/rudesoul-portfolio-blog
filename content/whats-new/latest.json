@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T21:32:58.060Z",
+  "lastUpdated": "2026-12-18T11:40:06.736Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
@@ -7,46 +7,46 @@
       "id": "1",
       "title": "Mistral 5 Nano and Flash Released",
       "category": "AI & LLMs",
-      "summary": "Mistral has unveiled its latest models, Mistral 5 Nano and Flash, which promise enhanced performance and efficiency for AI applications. Developers and engineers should explore these advancements to leverage cutting-edge capabilities in their projects.",
+      "summary": "Mistral has unveiled its latest AI models, Mistral 5 Nano and Flash, which promise enhanced performance and efficiency for developers working on AI applications. These models are expected to significantly reduce the computational resources required for training and inference, making advanced AI more accessible.",
       "sourceUrl": "https://mistral.ai/news/mistral-5/",
-      "sourceName": "Mistral.ai",
-      "timeAgo": "2h ago"
+      "sourceName": "Mistral",
+      "timeAgo": "17h ago"
     },
     {
       "id": "2",
-      "title": "CVE-2026-127227: Critical Vulnerability in RedHat's Keycloak",
-      "category": "Security",
-      "summary": "A critical CVE-9.6 vulnerability in RedHat's Keycloak is currently being exploited, posing significant risks to applications using this identity management solution. Developers should prioritize patching and securing their systems to mitigate potential breaches.",
-      "sourceUrl": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "sourceName": "NVD",
-      "timeAgo": "47m ago"
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "category": "Web Development",
+      "summary": "Rune has introduced a new framework that allows developers to create native desktop applications using web technologies, eliminating the need for Electron. This shift could lead to more efficient applications with better performance and lower resource consumption.",
+      "sourceUrl": "https://opencode.ai/changelog/v2.6.0",
+      "sourceName": "Opencode",
+      "timeAgo": "20h ago"
     },
     {
       "id": "3",
-      "title": "Goodbye Electron: Native Desktop and Web on Rune",
-      "category": "Web Development",
-      "summary": "Rune has introduced a new framework that allows developers to create native desktop applications using web technologies, eliminating the need for Electron. This shift could significantly improve performance and user experience for cross-platform applications.",
-      "sourceUrl": "https://opencode.ai/changelog/v2.6.0",
-      "sourceName": "Opencode.ai",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "category": "Open Source",
+      "summary": "A new open-source project has emerged as a lightweight alternative to OpenAI's Skydive, built in Go and only ~30 MB in size. This could provide developers with a more accessible option for integrating AI capabilities into their applications without the overhead of larger frameworks.",
+      "sourceUrl": "https://github.com/web-casa/divemakeup",
+      "sourceName": "GitHub",
       "timeAgo": "6h ago"
     },
     {
       "id": "4",
-      "title": "Claude Conjectures: New Insights in AI",
-      "category": "AI & LLMs",
-      "summary": "Anthropic has published new insights in their 'Claude Conjectures' series, exploring the implications of AI advancements on society and technology. Engineers and developers should engage with these findings to better understand the evolving landscape of AI.",
-      "sourceUrl": "https://www.anthropic.com/conjectures",
-      "sourceName": "Anthropic",
-      "timeAgo": "4h ago"
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "category": "Security",
+      "summary": "A new research paper details the formal verification of Signal's security protocols at the machine-code level, ensuring that the messaging app remains secure against various threats. This rigorous approach to security verification can inspire developers to adopt similar methodologies in their own applications.",
+      "sourceUrl": "https://arxiv.org/abs/2612.26424",
+      "sourceName": "arXiv",
+      "timeAgo": "8h ago"
     },
     {
       "id": "5",
-      "title": "Go 1.28 Release Candidate Now Available",
-      "category": "Open Source",
-      "summary": "The Go programming language has released its 1.28 Release Candidate, featuring performance improvements and new language features. Developers should test this release to prepare for the final version and leverage the latest enhancements in their applications.",
-      "sourceUrl": "https://go.dev/doc/go1.28",
-      "sourceName": "Go.dev",
-      "timeAgo": "4h ago"
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "category": "Systems & Architecture",
+      "summary": "The NoModem project demonstrates how to achieve LTE connectivity using a low-cost ESP32-S3 without traditional modem components, showcasing innovative approaches to IoT connectivity. This could significantly lower the barrier to entry for developers looking to implement cellular communication in their projects.",
+      "sourceUrl": "https://github.com/jonathanmuller/NoModem",
+      "sourceName": "GitHub",
+      "timeAgo": "5h ago"
     }
   ]
 }
