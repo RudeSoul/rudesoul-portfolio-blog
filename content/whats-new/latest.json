@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-18T11:40:06.736Z",
+  "lastUpdated": "2026-12-18T21:20:16.045Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Mistral 5 Nano and Flash Released",
-      "category": "AI & LLMs",
-      "summary": "Mistral has unveiled its latest AI models, Mistral 5 Nano and Flash, which promise enhanced performance and efficiency for developers working on AI applications. These models are expected to significantly reduce the computational resources required for training and inference, making advanced AI more accessible.",
-      "sourceUrl": "https://mistral.ai/news/mistral-5/",
-      "sourceName": "Mistral",
-      "timeAgo": "17h ago"
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "category": "Security",
+      "summary": "Redis has confirmed a security breach affecting GitHub accounts, where attackers hijacked accounts to compromise a package signing key. This incident raises concerns about supply chain security and the importance of safeguarding developer accounts.",
+      "sourceUrl": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "sourceName": "Knoxcall",
+      "timeAgo": "23m ago"
     },
     {
       "id": "2",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "category": "Web Development",
-      "summary": "Rune has introduced a new framework that allows developers to create native desktop applications using web technologies, eliminating the need for Electron. This shift could lead to more efficient applications with better performance and lower resource consumption.",
-      "sourceUrl": "https://opencode.ai/changelog/v2.6.0",
-      "sourceName": "Opencode",
-      "timeAgo": "20h ago"
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "category": "AI & LLMs",
+      "summary": "OpenAI has released GPT-Live-1.2, which introduces full-duplex video capabilities, enhancing interactive AI applications. This development is significant for developers looking to integrate more dynamic and responsive AI interactions in their projects.",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "sourceName": "OpenAI",
+      "timeAgo": "5h ago"
     },
     {
       "id": "3",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "title": "New versions of CockroachDB are going to be closed source",
       "category": "Open Source",
-      "summary": "A new open-source project has emerged as a lightweight alternative to OpenAI's Skydive, built in Go and only ~30 MB in size. This could provide developers with a more accessible option for integrating AI capabilities into their applications without the overhead of larger frameworks.",
-      "sourceUrl": "https://github.com/web-casa/divemakeup",
-      "sourceName": "GitHub",
-      "timeAgo": "6h ago"
+      "summary": "Cockroach Labs has announced that future versions of CockroachDB will transition to a closed-source model, which could impact the open-source community and developers relying on its features. This shift raises questions about the future of open-source database solutions.",
+      "sourceUrl": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "sourceName": "Cockroach Labs",
+      "timeAgo": "29m ago"
     },
     {
       "id": "4",
-      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "category": "Security",
-      "summary": "A new research paper details the formal verification of Signal's security protocols at the machine-code level, ensuring that the messaging app remains secure against various threats. This rigorous approach to security verification can inspire developers to adopt similar methodologies in their own applications.",
-      "sourceUrl": "https://arxiv.org/abs/2612.26424",
-      "sourceName": "arXiv",
-      "timeAgo": "8h ago"
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "category": "AI & LLMs",
+      "summary": "A new implementation using Mistral 5 Nano has achieved an impressive 107.9 tokens per second on a single RTX 3090, showcasing the potential for high-performance AI model inference. Developers working with AI models can leverage this advancement for more efficient processing.",
+      "sourceUrl": "https://github.com/V3sr/chonk.cpp",
+      "sourceName": "GitHub",
+      "timeAgo": "1h ago"
     },
     {
       "id": "5",
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "category": "Systems & Architecture",
-      "summary": "The NoModem project demonstrates how to achieve LTE connectivity using a low-cost ESP32-S3 without traditional modem components, showcasing innovative approaches to IoT connectivity. This could significantly lower the barrier to entry for developers looking to implement cellular communication in their projects.",
-      "sourceUrl": "https://github.com/jonathanmuller/NoModem",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "category": "Open Source",
+      "summary": "Swarmholler is a new tool that allows users to search Anna's Archive and other catalogs offline, enhancing accessibility to a wealth of knowledge without internet dependency. This project is particularly valuable for developers interested in offline-first applications and data retrieval.",
+      "sourceUrl": "https://github.com/emberian/swarmholler",
       "sourceName": "GitHub",
-      "timeAgo": "5h ago"
+      "timeAgo": "3h ago"
     }
   ]
 }
