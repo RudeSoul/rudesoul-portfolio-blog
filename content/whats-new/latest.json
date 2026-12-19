@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-18T21:20:16.045Z",
+  "lastUpdated": "2026-12-19T11:05:43.790Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "category": "Security",
-      "summary": "Redis has confirmed a security breach affecting GitHub accounts, where attackers hijacked accounts to compromise a package signing key. This incident raises concerns about supply chain security and the importance of safeguarding developer accounts.",
+      "summary": "Redis has confirmed a security breach affecting GitHub accounts that compromised a package signing key, raising concerns about the integrity of software packages. Developers should be vigilant about security practices and consider the implications of using affected packages.",
       "sourceUrl": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
       "sourceName": "Knoxcall",
-      "timeAgo": "23m ago"
+      "timeAgo": "14h ago"
     },
     {
       "id": "2",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "category": "AI & LLMs",
-      "summary": "OpenAI has released GPT-Live-1.2, which introduces full-duplex video capabilities, enhancing interactive AI applications. This development is significant for developers looking to integrate more dynamic and responsive AI interactions in their projects.",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "sourceName": "OpenAI",
-      "timeAgo": "5h ago"
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "category": "Security",
+      "summary": "GitLab has announced support for post-quantum SSH keys, enhancing security against potential future quantum computing threats. This move is crucial for developers looking to future-proof their security practices in an evolving technological landscape.",
+      "sourceUrl": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "sourceName": "GitLab",
+      "timeAgo": "7h ago"
     },
     {
       "id": "3",
-      "title": "New versions of CockroachDB are going to be closed source",
-      "category": "Open Source",
-      "summary": "Cockroach Labs has announced that future versions of CockroachDB will transition to a closed-source model, which could impact the open-source community and developers relying on its features. This shift raises questions about the future of open-source database solutions.",
-      "sourceUrl": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "sourceName": "Cockroach Labs",
-      "timeAgo": "29m ago"
+      "title": "Muse Glimmer 1.5",
+      "category": "AI & LLMs",
+      "summary": "Meta AI has released Muse Glimmer 1.5, an updated version of its generative model that improves performance and capabilities in creative tasks. Developers and researchers in AI should explore these enhancements for potential applications in their projects.",
+      "sourceUrl": "https://dev.meta.ai/models/muse-glimmer",
+      "sourceName": "Meta AI",
+      "timeAgo": "13h ago"
     },
     {
       "id": "4",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "title": "Expanding our safeguards on AI research",
       "category": "AI & LLMs",
-      "summary": "A new implementation using Mistral 5 Nano has achieved an impressive 107.9 tokens per second on a single RTX 3090, showcasing the potential for high-performance AI model inference. Developers working with AI models can leverage this advancement for more efficient processing.",
-      "sourceUrl": "https://github.com/V3sr/chonk.cpp",
-      "sourceName": "GitHub",
-      "timeAgo": "1h ago"
+      "summary": "Anthropic has announced new measures to enhance the safety and ethical considerations of AI research, reflecting a growing commitment to responsible AI development. Engineers and researchers should stay informed about these guidelines to align their work with best practices.",
+      "sourceUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "sourceName": "Anthropic",
+      "timeAgo": "9h ago"
     },
     {
       "id": "5",
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "title": "Anna's Archive Torrent Swarm Triage",
       "category": "Open Source",
-      "summary": "Swarmholler is a new tool that allows users to search Anna's Archive and other catalogs offline, enhancing accessibility to a wealth of knowledge without internet dependency. This project is particularly valuable for developers interested in offline-first applications and data retrieval.",
-      "sourceUrl": "https://github.com/emberian/swarmholler",
-      "sourceName": "GitHub",
-      "timeAgo": "3h ago"
+      "summary": "The Anna's Archive project has introduced a new tool for managing torrent swarms, aimed at improving the accessibility and organization of archived materials. Open source developers can leverage this tool to enhance their own projects related to data preservation.",
+      "sourceUrl": "https://project-elyx.github.io/ATor/",
+      "sourceName": "Project Elyx",
+      "timeAgo": "16h ago"
     }
   ]
 }
