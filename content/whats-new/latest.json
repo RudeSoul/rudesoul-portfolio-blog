@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-19T20:37:47.941Z",
+  "lastUpdated": "2026-12-20T11:15:58.588Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "MIT Releases New MITNC-1.0 License for AI Projects",
-      "category": "Open Source",
-      "summary": "MIT has introduced the MITNC-1.0 license, aimed at providing clearer guidelines for the use of AI technologies in open-source projects. This new license is significant for developers as it addresses the growing concerns around AI ethics and usage rights.",
-      "sourceUrl": "https://github.com/the-shop/mitnc",
-      "sourceName": "GitHub",
-      "timeAgo": "4h ago"
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "category": "Web Development",
+      "summary": "TypeScript has introduced a new Content Mapper API that enhances the way developers manage and manipulate content types. This development is significant as it allows for more efficient data handling and improved type safety in web applications.",
+      "sourceUrl": "https://colinhacks.com/essays/typescript-content-mappers",
+      "sourceName": "colinhacks.com",
+      "timeAgo": "3h ago"
     },
     {
       "id": "2",
-      "title": "Manifold Open-Sources Chicane to Combat AI-Powered Attacks",
-      "category": "Open Source",
-      "summary": "Manifold has released Chicane, an open-source tool designed to create decoys that can help defend against AI-driven cyber attacks. This development is crucial for engineers focusing on cybersecurity, as it enhances the toolkit available for protecting systems from evolving threats.",
-      "sourceUrl": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "sourceName": "Manifold Security",
-      "timeAgo": "2h ago"
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "category": "AI & LLMs",
+      "summary": "The release of DeepSeek v4.1 offers a new model that achieves impressive speeds of 812 tokens per second, making it one of the fastest uncensored AI models available. Developers and researchers should take note as this could significantly enhance the efficiency of their AI applications.",
+      "sourceUrl": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "sourceName": "compute.cheap",
+      "timeAgo": "8h ago"
     },
     {
       "id": "3",
-      "title": "1Password to Cease Support for Linux Devices After Security Breach",
-      "category": "Security",
-      "summary": "1Password has announced it will stop supporting Linux devices following a security breach linked to a fake job interview. This decision highlights the importance of security protocols in software development and the potential risks associated with corporate practices.",
-      "sourceUrl": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "sourceName": "The Register",
-      "timeAgo": "5h ago"
+      "title": "Don't pay Claude API rates",
+      "category": "AI & LLMs",
+      "summary": "A new article discusses strategies for developers to avoid high costs associated with using the Claude API for AI applications. This insight is crucial for engineers looking to optimize their budgets while still leveraging advanced AI capabilities.",
+      "sourceUrl": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "sourceName": "lukasschwab.me",
+      "timeAgo": "12h ago"
     },
     {
       "id": "4",
-      "title": "Anthropic Raises Concerns Over Scientific Freedom in AI Development",
-      "category": "AI & LLMs",
-      "summary": "A recent discussion has emerged around Anthropic's influence on scientific freedom, suggesting that their practices could pose a threat to open research. This is a critical issue for AI developers and researchers as it impacts the future of collaborative innovation in the field.",
-      "sourceUrl": "https://twitter.com/mark_k/status/2134189805395120497",
-      "sourceName": "Twitter",
-      "timeAgo": "6h ago"
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "category": "Systems & Architecture",
+      "summary": "AMD's Venice System on Chip (SoC) introduces innovative architecture aimed at improving data processing efficiency. This development is important for engineers focused on optimizing hardware performance for data-intensive applications.",
+      "sourceUrl": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "sourceName": "chipsandcheese.com",
+      "timeAgo": "7h ago"
     },
     {
       "id": "5",
-      "title": "Expanding Safeguards on AI Research by Anthropic",
-      "category": "AI & LLMs",
-      "summary": "Anthropic has announced new measures to enhance safeguards in AI research, aiming to mitigate risks associated with advanced AI systems. This initiative is vital for developers and researchers as it sets a precedent for responsible AI development practices.",
-      "sourceUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "sourceName": "Anthropic",
-      "timeAgo": "18h ago"
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "category": "Open Source",
+      "summary": "The ESP-DECT project demonstrates how to create a DECT base station using an inexpensive ESP32-S3 microcontroller without the need for a dedicated DECT chip. This open-source initiative is a game-changer for developers interested in low-cost telecommunications solutions.",
+      "sourceUrl": "https://github.com/gianklug/esp-dect",
+      "sourceName": "github.com",
+      "timeAgo": "8h ago"
     }
   ]
 }
