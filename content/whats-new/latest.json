@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-20T11:15:58.588Z",
+  "lastUpdated": "2026-12-20T20:48:50.694Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "category": "Web Development",
-      "summary": "TypeScript has introduced a new Content Mapper API that enhances the way developers manage and manipulate content types. This development is significant as it allows for more efficient data handling and improved type safety in web applications.",
-      "sourceUrl": "https://colinhacks.com/essays/typescript-content-mappers",
-      "sourceName": "colinhacks.com",
-      "timeAgo": "3h ago"
+      "title": "3FS: High Performance Distributed Filesystem",
+      "category": "Open Source",
+      "summary": "3FS is a new high-performance distributed filesystem designed for efficient data storage and retrieval. Developers should care as it offers a robust solution for managing large datasets in distributed environments.",
+      "sourceUrl": "https://github.com/deepseek-ai/3fs",
+      "sourceName": "GitHub",
+      "timeAgo": "2h ago"
     },
     {
       "id": "2",
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "category": "AI & LLMs",
-      "summary": "The release of DeepSeek v4.1 offers a new model that achieves impressive speeds of 812 tokens per second, making it one of the fastest uncensored AI models available. Developers and researchers should take note as this could significantly enhance the efficiency of their AI applications.",
-      "sourceUrl": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "sourceName": "compute.cheap",
-      "timeAgo": "8h ago"
-    },
-    {
-      "id": "3",
-      "title": "Don't pay Claude API rates",
-      "category": "AI & LLMs",
-      "summary": "A new article discusses strategies for developers to avoid high costs associated with using the Claude API for AI applications. This insight is crucial for engineers looking to optimize their budgets while still leveraging advanced AI capabilities.",
-      "sourceUrl": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "sourceName": "lukasschwab.me",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "category": "Web Development",
+      "summary": "The new Content Mapper API in TypeScript enhances the way developers handle content mapping in applications, streamlining the development process. This update is crucial for developers looking to improve their code's maintainability and efficiency.",
+      "sourceUrl": "https://colinhacks.com/essays/typescript-content-mappers",
+      "sourceName": "Colin Hacks",
       "timeAgo": "12h ago"
     },
     {
+      "id": "3",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "category": "Open Source",
+      "summary": "Luxir is an open-source search engine that combines full-text search capabilities with vector and faceted search, providing advanced analytics features. This tool is significant for developers needing powerful search functionalities in their applications.",
+      "sourceUrl": "https://luxir.org/",
+      "sourceName": "Luxir",
+      "timeAgo": "2h ago"
+    },
+    {
       "id": "4",
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "category": "Systems & Architecture",
-      "summary": "AMD's Venice System on Chip (SoC) introduces innovative architecture aimed at improving data processing efficiency. This development is important for engineers focused on optimizing hardware performance for data-intensive applications.",
-      "sourceUrl": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "sourceName": "chipsandcheese.com",
-      "timeAgo": "7h ago"
+      "title": "Block Anthropic traffic from your websites",
+      "category": "Security",
+      "summary": "A new GitHub project allows developers to block traffic from Anthropic's services, enhancing website security and user privacy. This is particularly relevant for developers concerned about data protection and unwanted traffic.",
+      "sourceUrl": "https://github.com/LEXUGE/robotic",
+      "sourceName": "GitHub",
+      "timeAgo": "8h ago"
     },
     {
       "id": "5",
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "category": "Open Source",
-      "summary": "The ESP-DECT project demonstrates how to create a DECT base station using an inexpensive ESP32-S3 microcontroller without the need for a dedicated DECT chip. This open-source initiative is a game-changer for developers interested in low-cost telecommunications solutions.",
-      "sourceUrl": "https://github.com/gianklug/esp-dect",
-      "sourceName": "github.com",
-      "timeAgo": "8h ago"
+      "title": "Mistral 5 Architecture Notes",
+      "category": "AI & LLMs",
+      "summary": "The Mistral 5 architecture notes provide insights into the design and functionality of this advanced AI model, highlighting its potential applications. Developers and engineers should pay attention to these notes for a deeper understanding of cutting-edge AI technologies.",
+      "sourceUrl": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "sourceName": "Sebastian Raschka",
+      "timeAgo": "2d ago"
     }
   ]
 }
