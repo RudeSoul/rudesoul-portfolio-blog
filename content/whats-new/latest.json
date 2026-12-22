@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-21T23:51:01.740Z",
+  "lastUpdated": "2026-12-22T13:00:37.546Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Opus 5.6 and Sonnet 5.6 Released",
-      "category": "AI & LLMs",
-      "summary": "Anthropic has released versions 5.6 of Opus and Sonnet, enhancing their capabilities in natural language processing. Developers should explore these updates to leverage improved performance in AI applications.",
-      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "sourceName": "Anthropic",
-      "timeAgo": "4h ago"
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "category": "Web Development",
+      "summary": "Bosch has introduced official APIs for their heat pumps, enabling both local and remote access for developers. This development allows for greater integration and automation in smart home systems, which is crucial for engineers working in IoT and home automation.",
+      "sourceUrl": "https://developer.bosch-homecomfortgroup.com/",
+      "sourceName": "Bosch Home Comfort Group",
+      "timeAgo": "1h ago"
     },
     {
       "id": "2",
-      "title": "Don't Cancel Your Subscriptions, Open-Source Your Traces",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
       "category": "Open Source",
-      "summary": "A new initiative encourages users to share their agent logs to foster open-source LLM research, promoting collaboration and transparency in AI development. This move can significantly enhance the quality and diversity of training data available for AI models.",
-      "sourceUrl": "https://www.jonat.li/writing/share-your-traces",
-      "sourceName": "Jonat.li",
-      "timeAgo": "3h ago"
+      "summary": "Common Traces has launched a platform for users to upload their agent logs, which will help in advancing open-source research in large language models. This initiative is significant for developers and researchers aiming to improve LLM performance and transparency.",
+      "sourceUrl": "https://commontraces.org/",
+      "sourceName": "Common Traces",
+      "timeAgo": "17h ago"
     },
     {
       "id": "3",
-      "title": "Portugal's Largest Bank Shuts Website and App After Cyberattack",
-      "category": "Security",
-      "summary": "A cyberattack has forced Portugal's largest bank to take its online services offline, highlighting the ongoing vulnerabilities in financial systems. Developers and engineers should take note of this incident to strengthen security measures in their own applications.",
-      "sourceUrl": "https://www.cgd.pt/",
-      "sourceName": "CGD",
-      "timeAgo": "2h ago"
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "category": "AI & LLMs",
+      "summary": "The pricing strategies of DeepSeek are reportedly leading Anthropic to engage with government regulations, potentially impacting the AI landscape. Developers should be aware of these shifts as they could affect the availability and cost of AI tools.",
+      "sourceUrl": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "sourceName": "Mutable",
+      "timeAgo": "10h ago"
     },
     {
       "id": "4",
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "category": "AI & LLMs",
-      "summary": "Nvidia and SpaceXSI have joined the Frontier Model Forum, aiming to advance the development of large-scale AI models responsibly. This collaboration could lead to significant breakthroughs in AI technology and ethics.",
-      "sourceUrl": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "sourceName": "Frontier Model Forum",
-      "timeAgo": "4h ago"
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "category": "Security",
+      "summary": "A recent discussion highlights the limitations of Claude in performing XSS audits without specific access permissions. This raises important considerations for developers regarding security tools and their operational constraints.",
+      "sourceUrl": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "sourceName": "Comentr",
+      "timeAgo": "6h ago"
     },
     {
       "id": "5",
-      "title": "Upload Your Agent Logs to Accelerate Open-Source LLM Research",
-      "category": "Open Source",
-      "summary": "A new platform invites users to upload their agent logs to support open-source research in large language models. This initiative aims to democratize AI development and enhance the training datasets available to researchers.",
-      "sourceUrl": "https://commontraces.org/",
-      "sourceName": "Common Traces",
-      "timeAgo": "3h ago"
+      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
+      "category": "Systems & Architecture",
+      "summary": "A thought-provoking article explores the relevance of software architecture in an era where AI is increasingly responsible for code generation. This discussion is vital for engineers to consider how architectural principles may evolve alongside AI advancements.",
+      "sourceUrl": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+      "sourceName": "Mindmeld360",
+      "timeAgo": "2h ago"
     }
   ]
 }
