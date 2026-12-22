@@ -1,51 +1,51 @@
 {
-  "lastUpdated": "2026-12-22T13:00:37.546Z",
+  "lastUpdated": "2026-12-22T22:32:46.560Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "category": "Web Development",
-      "summary": "Bosch has introduced official APIs for their heat pumps, enabling both local and remote access for developers. This development allows for greater integration and automation in smart home systems, which is crucial for engineers working in IoT and home automation.",
-      "sourceUrl": "https://developer.bosch-homecomfortgroup.com/",
-      "sourceName": "Bosch Home Comfort Group",
-      "timeAgo": "1h ago"
-    },
-    {
-      "id": "2",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "category": "Open Source",
-      "summary": "Common Traces has launched a platform for users to upload their agent logs, which will help in advancing open-source research in large language models. This initiative is significant for developers and researchers aiming to improve LLM performance and transparency.",
-      "sourceUrl": "https://commontraces.org/",
-      "sourceName": "Common Traces",
-      "timeAgo": "17h ago"
-    },
-    {
-      "id": "3",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "category": "AI & LLMs",
-      "summary": "The pricing strategies of DeepSeek are reportedly leading Anthropic to engage with government regulations, potentially impacting the AI landscape. Developers should be aware of these shifts as they could affect the availability and cost of AI tools.",
-      "sourceUrl": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "sourceName": "Mutable",
-      "timeAgo": "10h ago"
-    },
-    {
-      "id": "4",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "category": "Security",
-      "summary": "A recent discussion highlights the limitations of Claude in performing XSS audits without specific access permissions. This raises important considerations for developers regarding security tools and their operational constraints.",
-      "sourceUrl": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "sourceName": "Comentr",
+      "summary": "Mistral has launched a new initiative called Mistral Discovery, which aims to provide scientists with advanced AI tools to enhance their research capabilities. This development is significant as it democratizes access to cutting-edge AI technologies, empowering researchers across various fields.",
+      "sourceUrl": "https://mistral.ai/news/mistral-discovery/",
+      "sourceName": "Mistral",
       "timeAgo": "6h ago"
     },
     {
-      "id": "5",
-      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
+      "id": "2",
+      "title": "New York governor vetoes threat to the open web",
+      "category": "Open Source",
+      "summary": "Governor Hochul of New York has vetoed a bill that posed a significant threat to open web principles, ensuring that developers and users can continue to benefit from an open and accessible internet. This decision is crucial for maintaining a diverse and innovative online ecosystem.",
+      "sourceUrl": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "sourceName": "Electronic Frontier Foundation",
+      "timeAgo": "1d ago"
+    },
+    {
+      "id": "3",
+      "title": "Linux on Apple Silicon M1-M6",
       "category": "Systems & Architecture",
-      "summary": "A thought-provoking article explores the relevance of software architecture in an era where AI is increasingly responsible for code generation. This discussion is vital for engineers to consider how architectural principles may evolve alongside AI advancements.",
-      "sourceUrl": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
-      "sourceName": "Mindmeld360",
+      "summary": "A new project has emerged that enables Linux to run on Apple's M1 to M6 silicon chips, expanding the capabilities of these devices for developers and engineers. This development is significant as it opens up new possibilities for software development and system architecture on Apple's hardware.",
+      "sourceUrl": "https://aurorasilicon.org/",
+      "sourceName": "Aurora Silicon",
+      "timeAgo": "8h ago"
+    },
+    {
+      "id": "4",
+      "title": "OpenRouter Introduces 'Verified ZDR'",
+      "category": "AI & LLMs",
+      "summary": "OpenRouter has announced the launch of 'Verified ZDR', a new feature designed to enhance the reliability and security of AI-generated outputs. This development is important for developers working with AI systems, as it addresses concerns about the trustworthiness of AI-generated content.",
+      "sourceUrl": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "sourceName": "OpenRouter",
+      "timeAgo": "1h ago"
+    },
+    {
+      "id": "5",
+      "title": "Starship Caught",
+      "category": "Systems & Architecture",
+      "summary": "SpaceX's Starship has successfully completed a critical flight test, showcasing advancements in aerospace engineering and design. This development is vital for engineers in the aerospace sector as it demonstrates the progress towards reusable space travel technology.",
+      "sourceUrl": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "sourceName": "Space.com",
       "timeAgo": "2h ago"
     }
   ]
