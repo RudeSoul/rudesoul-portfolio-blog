@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-22T22:32:46.560Z",
+  "lastUpdated": "2026-12-23T12:45:51.749Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "category": "AI & LLMs",
-      "summary": "Mistral has launched a new initiative called Mistral Discovery, which aims to provide scientists with advanced AI tools to enhance their research capabilities. This development is significant as it democratizes access to cutting-edge AI technologies, empowering researchers across various fields.",
-      "sourceUrl": "https://mistral.ai/news/mistral-discovery/",
-      "sourceName": "Mistral",
-      "timeAgo": "6h ago"
-    },
-    {
-      "id": "2",
-      "title": "New York governor vetoes threat to the open web",
-      "category": "Open Source",
-      "summary": "Governor Hochul of New York has vetoed a bill that posed a significant threat to open web principles, ensuring that developers and users can continue to benefit from an open and accessible internet. This decision is crucial for maintaining a diverse and innovative online ecosystem.",
-      "sourceUrl": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "sourceName": "Electronic Frontier Foundation",
-      "timeAgo": "1d ago"
-    },
-    {
-      "id": "3",
-      "title": "Linux on Apple Silicon M1-M6",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
       "category": "Systems & Architecture",
-      "summary": "A new project has emerged that enables Linux to run on Apple's M1 to M6 silicon chips, expanding the capabilities of these devices for developers and engineers. This development is significant as it opens up new possibilities for software development and system architecture on Apple's hardware.",
-      "sourceUrl": "https://aurorasilicon.org/",
-      "sourceName": "Aurora Silicon",
+      "summary": "UTM has released version 5.0.8, introducing snapshots and disposable virtual machines for Apple Virtualization. This enhancement allows developers to manage virtual environments more efficiently, improving testing and development workflows.",
+      "sourceUrl": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "sourceName": "GitHub",
       "timeAgo": "8h ago"
     },
     {
-      "id": "4",
-      "title": "OpenRouter Introduces 'Verified ZDR'",
-      "category": "AI & LLMs",
-      "summary": "OpenRouter has announced the launch of 'Verified ZDR', a new feature designed to enhance the reliability and security of AI-generated outputs. This development is important for developers working with AI systems, as it addresses concerns about the trustworthiness of AI-generated content.",
-      "sourceUrl": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "sourceName": "OpenRouter",
+      "id": "2",
+      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+      "category": "Security",
+      "summary": "A recent investigation uncovered two significant security vulnerabilities in the Odysseus AI workspace used by PewDiePie. Developers should take note of these findings to enhance their own security practices and safeguard against similar issues.",
+      "sourceUrl": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+      "sourceName": "Endorlabs",
       "timeAgo": "1h ago"
     },
     {
+      "id": "3",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "category": "AI & LLMs",
+      "summary": "Mistral has announced a new Max-Tier pricing model for its AI services, allowing users to utilize $1.8k in Vibe credits. This move is significant for developers looking to leverage advanced AI capabilities at a scalable cost.",
+      "sourceUrl": "https://mistral.ai/pricing/",
+      "sourceName": "Mistral",
+      "timeAgo": "14h ago"
+    },
+    {
+      "id": "4",
+      "title": "Verified ZDR",
+      "category": "Open Source",
+      "summary": "The launch of Verified ZDR marks a significant advancement in open-source technology, providing developers with a robust framework for zero-downtime releases. This innovation is crucial for enhancing deployment strategies and minimizing service interruptions.",
+      "sourceUrl": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "sourceName": "OpenRouter",
+      "timeAgo": "16h ago"
+    },
+    {
       "id": "5",
-      "title": "Starship Caught",
-      "category": "Systems & Architecture",
-      "summary": "SpaceX's Starship has successfully completed a critical flight test, showcasing advancements in aerospace engineering and design. This development is vital for engineers in the aerospace sector as it demonstrates the progress towards reusable space travel technology.",
-      "sourceUrl": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "sourceName": "Space.com",
-      "timeAgo": "2h ago"
+      "title": "Moonshot Kimi 3.2 Flash",
+      "category": "Web Development",
+      "summary": "The release of Moonshot Kimi 3.2 Flash introduces new features aimed at enhancing web application performance and user experience. Developers should explore these updates to improve their projects and leverage the latest advancements in web technology.",
+      "sourceUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "sourceName": "Kimi.ai",
+      "timeAgo": "6h ago"
     }
   ]
 }
