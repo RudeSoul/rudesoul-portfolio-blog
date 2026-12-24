@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-24T12:51:27.125Z",
+  "lastUpdated": "2026-12-24T22:14:58.551Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
       "category": "AI & LLMs",
-      "summary": "Nvidia's CEO Jensen Huang announced a strategic shift towards becoming a leading company in frontier AI models. This move is significant for developers as it indicates a focus on advanced AI capabilities that could enhance various applications and services.",
-      "sourceUrl": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "sourceName": "vectorwire.ai",
-      "timeAgo": "1h ago"
+      "summary": "OpenAI Codex has updated its capabilities to no longer generate original music compositions, including MIDI and notation formats. This change is significant for developers in music technology as it may impact the use of AI in creative applications.",
+      "sourceUrl": "https://github.com/openai/codex/issues/70477",
+      "sourceName": "GitHub",
+      "timeAgo": "2h ago"
     },
     {
       "id": "2",
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "category": "AI & LLMs",
-      "summary": "The Neutrino-2 model has been released, boasting 26 billion parameters while maintaining a compact size of 4.8 GB. This development is crucial for engineers as it showcases advancements in efficient AI model design, potentially enabling faster deployments and lower resource consumption.",
-      "sourceUrl": "https://www.fermionresearch.com/research/neutrino-2/",
-      "sourceName": "fermionresearch.com",
-      "timeAgo": "6h ago"
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "category": "Open Source",
+      "summary": "A coalition of open-source AI advocates is mobilizing to influence policy decisions in Washington, D.C. This movement is crucial for developers and engineers as it seeks to shape the regulatory landscape for AI technologies.",
+      "sourceUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "sourceName": "Semafor",
+      "timeAgo": "1d ago"
     },
     {
       "id": "3",
-      "title": "Samsung moves SmartThings API access behind paywall",
-      "category": "Web Development",
-      "summary": "Samsung has decided to restrict access to its SmartThings API by placing it behind a paywall. This change is important for developers in the smart home ecosystem as it may impact integration strategies and accessibility for third-party applications.",
-      "sourceUrl": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-      "sourceName": "community.smartthings.com",
-      "timeAgo": "4h ago"
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "category": "AI & LLMs",
+      "summary": "Nvidia's CEO Jensen Huang announced a strategic shift towards becoming a leading company in frontier AI models. This development is pivotal for engineers and developers as it signals increased competition and innovation in the AI space.",
+      "sourceUrl": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "sourceName": "VectorWire",
+      "timeAgo": "10h ago"
     },
     {
       "id": "4",
-      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "category": "Security",
-      "summary": "A Dutch court has issued an immediate ban on the sale of Meta's smart glasses due to privacy concerns. This ruling is significant for developers and companies in the tech industry as it highlights the increasing scrutiny over user privacy and data protection in wearable technology.",
-      "sourceUrl": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "sourceName": "thefirewall.eu",
-      "timeAgo": "1h ago"
+      "summary": "A Dutch court has mandated Meta to stop selling its smart glasses due to privacy concerns. This ruling is significant for developers in the hardware and software sectors as it raises important questions about user data protection and compliance.",
+      "sourceUrl": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "sourceName": "Reuters",
+      "timeAgo": "10h ago"
     },
     {
       "id": "5",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "category": "Open Source",
-      "summary": "A new open-source project has been launched to track sentiment around AI labs and their models on Hacker News. This tool could be valuable for developers and researchers looking to gauge community feedback and trends in AI development.",
-      "sourceUrl": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "sourceName": "adriankrebs.ch",
-      "timeAgo": "19h ago"
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "category": "Systems & Architecture",
+      "summary": "A new project demonstrates the feasibility of running a Hackintosh on ARM architecture with support for AMD RDNA3 GPUs. This is an important development for engineers interested in cross-platform compatibility and performance optimization.",
+      "sourceUrl": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "sourceName": "Jeff Geerling",
+      "timeAgo": "6h ago"
     }
   ]
 }
