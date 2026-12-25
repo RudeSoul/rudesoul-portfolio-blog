@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-24T22:14:58.551Z",
+  "lastUpdated": "2026-12-25T12:42:22.682Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "category": "AI & LLMs",
-      "summary": "OpenAI Codex has updated its capabilities to no longer generate original music compositions, including MIDI and notation formats. This change is significant for developers in music technology as it may impact the use of AI in creative applications.",
-      "sourceUrl": "https://github.com/openai/codex/issues/70477",
-      "sourceName": "GitHub",
-      "timeAgo": "2h ago"
-    },
-    {
-      "id": "2",
       "title": "Open-source AI backers are organizing for a Washington fight",
       "category": "Open Source",
-      "summary": "A coalition of open-source AI advocates is mobilizing to influence policy decisions in Washington, D.C. This movement is crucial for developers and engineers as it seeks to shape the regulatory landscape for AI technologies.",
+      "summary": "A coalition of open-source AI advocates is mobilizing to influence policy and regulation in Washington, D.C. This movement is crucial for developers and engineers as it could shape the future landscape of AI development and deployment.",
       "sourceUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "sourceName": "Semafor",
       "timeAgo": "1d ago"
     },
     {
+      "id": "2",
+      "title": "What's New in Ruby 4.1",
+      "category": "Web Development",
+      "summary": "The latest release of Ruby 4.1 introduces several performance enhancements and new features aimed at improving developer productivity. Understanding these updates is essential for web engineers looking to leverage the latest capabilities of the Ruby programming language.",
+      "sourceUrl": "https://nithinbekal.com/posts/ruby-4-1/",
+      "sourceName": "Nithin Bekal",
+      "timeAgo": "9h ago"
+    },
+    {
       "id": "3",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "category": "AI & LLMs",
-      "summary": "Nvidia's CEO Jensen Huang announced a strategic shift towards becoming a leading company in frontier AI models. This development is pivotal for engineers and developers as it signals increased competition and innovation in the AI space.",
-      "sourceUrl": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "sourceName": "VectorWire",
-      "timeAgo": "10h ago"
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "category": "Open Source",
+      "summary": "Regolith provides a modern desktop environment tailored for productivity on Debian and Ubuntu systems, utilizing i3 as the window manager. This development is significant for engineers seeking efficient and customizable environments for their workflows.",
+      "sourceUrl": "https://regolith-desktop.com/",
+      "sourceName": "Regolith Desktop",
+      "timeAgo": "5h ago"
     },
     {
       "id": "4",
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
       "category": "Security",
-      "summary": "A Dutch court has mandated Meta to stop selling its smart glasses due to privacy concerns. This ruling is significant for developers in the hardware and software sectors as it raises important questions about user data protection and compliance.",
-      "sourceUrl": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "sourceName": "Reuters",
-      "timeAgo": "10h ago"
+      "summary": "Researchers have discovered a critical vulnerability in AirDrop that allows for a 0-click exploit via a TLS bug, posing significant security risks. Developers and engineers must be aware of this vulnerability to protect their applications and user data.",
+      "sourceUrl": "https://calif.io/research/airdrop",
+      "sourceName": "Calif.io",
+      "timeAgo": "14h ago"
     },
     {
       "id": "5",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "category": "Systems & Architecture",
-      "summary": "A new project demonstrates the feasibility of running a Hackintosh on ARM architecture with support for AMD RDNA3 GPUs. This is an important development for engineers interested in cross-platform compatibility and performance optimization.",
-      "sourceUrl": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "sourceName": "Jeff Geerling",
-      "timeAgo": "6h ago"
+      "title": "Anacron was backdoored, what now",
+      "category": "Open Source",
+      "summary": "A serious security incident has been reported involving a backdoor in the Anacron tool, affecting numerous systems. This situation highlights the importance of security audits in open-source projects and the need for developers to stay vigilant.",
+      "sourceUrl": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "sourceName": "Codon",
+      "timeAgo": "9h ago"
     }
   ]
 }
