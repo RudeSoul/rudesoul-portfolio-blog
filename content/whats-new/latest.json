@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-25T12:42:22.682Z",
+  "lastUpdated": "2026-12-25T22:13:59.576Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Open-source AI backers are organizing for a Washington fight",
+      "title": "Freenet 1.0 Released: A Milestone in Decentralized Web Technology",
       "category": "Open Source",
-      "summary": "A coalition of open-source AI advocates is mobilizing to influence policy and regulation in Washington, D.C. This movement is crucial for developers and engineers as it could shape the future landscape of AI development and deployment.",
-      "sourceUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "sourceName": "Semafor",
-      "timeAgo": "1d ago"
+      "summary": "Freenet 1.0 has been officially released, marking a significant advancement in decentralized web technology. Developers should explore its capabilities for building censorship-resistant applications and enhancing online privacy.",
+      "sourceUrl": "https://freenet.org/about/news/freenet-1-0/",
+      "sourceName": "Freenet",
+      "timeAgo": "4h ago"
     },
     {
       "id": "2",
-      "title": "What's New in Ruby 4.1",
+      "title": "Building a Ruby Compiler: A Deep Dive into Compiler Design",
       "category": "Web Development",
-      "summary": "The latest release of Ruby 4.1 introduces several performance enhancements and new features aimed at improving developer productivity. Understanding these updates is essential for web engineers looking to leverage the latest capabilities of the Ruby programming language.",
-      "sourceUrl": "https://nithinbekal.com/posts/ruby-4-1/",
-      "sourceName": "Nithin Bekal",
-      "timeAgo": "9h ago"
+      "summary": "A new blog post details the author's journey in building a Ruby compiler, providing insights into compiler design and implementation. This is a valuable resource for developers interested in language design and the intricacies of compiler construction.",
+      "sourceUrl": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "sourceName": "Timmorgan.org",
+      "timeAgo": "2h ago"
     },
     {
       "id": "3",
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "category": "Open Source",
-      "summary": "Regolith provides a modern desktop environment tailored for productivity on Debian and Ubuntu systems, utilizing i3 as the window manager. This development is significant for engineers seeking efficient and customizable environments for their workflows.",
-      "sourceUrl": "https://regolith-desktop.com/",
-      "sourceName": "Regolith Desktop",
-      "timeAgo": "5h ago"
+      "title": "Inference Cooperative: A New Approach to AI Model Sharing",
+      "category": "AI & LLMs",
+      "summary": "The Inference Cooperative has launched a platform for sharing AI models, aiming to streamline collaboration among developers and researchers. This initiative is crucial for accelerating AI development and fostering innovation in the field.",
+      "sourceUrl": "https://docs.inference.coop/",
+      "sourceName": "Inference Cooperative",
+      "timeAgo": "6h ago"
     },
     {
       "id": "4",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "category": "Security",
-      "summary": "Researchers have discovered a critical vulnerability in AirDrop that allows for a 0-click exploit via a TLS bug, posing significant security risks. Developers and engineers must be aware of this vulnerability to protect their applications and user data.",
-      "sourceUrl": "https://calif.io/research/airdrop",
-      "sourceName": "Calif.io",
-      "timeAgo": "14h ago"
+      "title": "Hyperbox: A Fast Email Client for Multiple Platforms",
+      "category": "Open Source",
+      "summary": "The Hyperbox project has released an email client that promises high speed and cross-platform compatibility for Linux, macOS, and Windows. Developers looking for efficient email solutions should consider contributing to or utilizing this open-source tool.",
+      "sourceUrl": "https://github.com/daedlock/hyperbox",
+      "sourceName": "GitHub",
+      "timeAgo": "1h ago"
     },
     {
       "id": "5",
-      "title": "Anacron was backdoored, what now",
-      "category": "Open Source",
-      "summary": "A serious security incident has been reported involving a backdoor in the Anacron tool, affecting numerous systems. This situation highlights the importance of security audits in open-source projects and the need for developers to stay vigilant.",
-      "sourceUrl": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "sourceName": "Codon",
-      "timeAgo": "9h ago"
+      "title": "Rogue: Edit Open-Weight Language Models with Ease",
+      "category": "AI & LLMs",
+      "summary": "The Rogue project introduces a tool for editing open-weight language models without the need for a refusal vector, simplifying the process for developers working with AI models. This advancement could significantly enhance model customization and usability.",
+      "sourceUrl": "https://github.com/italianconcerto/roguelm",
+      "sourceName": "GitHub",
+      "timeAgo": "4h ago"
     }
   ]
 }
