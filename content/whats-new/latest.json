@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-25T22:13:59.576Z",
+  "lastUpdated": "2026-12-26T11:59:18.214Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Freenet 1.0 Released: A Milestone in Decentralized Web Technology",
+      "title": "Freenet 1.0 Released: A Milestone for Decentralized Internet",
       "category": "Open Source",
-      "summary": "Freenet 1.0 has been officially released, marking a significant advancement in decentralized web technology. Developers should explore its capabilities for building censorship-resistant applications and enhancing online privacy.",
+      "summary": "Freenet 1.0 has been officially released, marking a significant advancement in decentralized internet technology. This version enhances user privacy and freedom of expression, making it a crucial tool for developers interested in secure and anonymous communication.",
       "sourceUrl": "https://freenet.org/about/news/freenet-1-0/",
       "sourceName": "Freenet",
-      "timeAgo": "4h ago"
+      "timeAgo": "17h ago"
     },
     {
       "id": "2",
-      "title": "Building a Ruby Compiler: A Deep Dive into Compiler Design",
+      "title": "Happy Eyeballs v3 Implementation in Firefox",
       "category": "Web Development",
-      "summary": "A new blog post details the author's journey in building a Ruby compiler, providing insights into compiler design and implementation. This is a valuable resource for developers interested in language design and the intricacies of compiler construction.",
-      "sourceUrl": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "sourceName": "Timmorgan.org",
-      "timeAgo": "2h ago"
+      "summary": "Firefox has implemented Happy Eyeballs v3, a protocol designed to improve connection times by trying both IPv4 and IPv6 simultaneously. This advancement is crucial for developers aiming to enhance user experience and connectivity in their web applications.",
+      "sourceUrl": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "sourceName": "IETF",
+      "timeAgo": "5h ago"
     },
     {
       "id": "3",
-      "title": "Inference Cooperative: A New Approach to AI Model Sharing",
-      "category": "AI & LLMs",
-      "summary": "The Inference Cooperative has launched a platform for sharing AI models, aiming to streamline collaboration among developers and researchers. This initiative is crucial for accelerating AI development and fostering innovation in the field.",
-      "sourceUrl": "https://docs.inference.coop/",
-      "sourceName": "Inference Cooperative",
-      "timeAgo": "6h ago"
+      "title": "Thin NbP Wires Outperform Copper in Computer Chips",
+      "category": "Systems & Architecture",
+      "summary": "Research reveals that thin niobium phosphide (NbP) wires outperform traditional copper in computer chips, offering superior performance and efficiency. This development is significant for engineers focused on advancing semiconductor technology and enhancing chip design.",
+      "sourceUrl": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "sourceName": "ASM International",
+      "timeAgo": "11h ago"
     },
     {
       "id": "4",
-      "title": "Hyperbox: A Fast Email Client for Multiple Platforms",
-      "category": "Open Source",
-      "summary": "The Hyperbox project has released an email client that promises high speed and cross-platform compatibility for Linux, macOS, and Windows. Developers looking for efficient email solutions should consider contributing to or utilizing this open-source tool.",
-      "sourceUrl": "https://github.com/daedlock/hyperbox",
-      "sourceName": "GitHub",
-      "timeAgo": "1h ago"
+      "title": "Abandonment of Safe Medical Advice by LLMs Under Patient Resistance",
+      "category": "AI & LLMs",
+      "summary": "A recent study highlights the challenges faced by large language models (LLMs) in providing safe medical advice when patients resist recommendations. This finding is critical for AI developers and healthcare professionals working on integrating AI into medical practices.",
+      "sourceUrl": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "sourceName": "Science",
+      "timeAgo": "5h ago"
     },
     {
       "id": "5",
-      "title": "Rogue: Edit Open-Weight Language Models with Ease",
-      "category": "AI & LLMs",
-      "summary": "The Rogue project introduces a tool for editing open-weight language models without the need for a refusal vector, simplifying the process for developers working with AI models. This advancement could significantly enhance model customization and usability.",
-      "sourceUrl": "https://github.com/italianconcerto/roguelm",
+      "title": "Touch Screens for Home Assistant: A New Integration",
+      "category": "Open Source",
+      "summary": "A new project on GitHub introduces touch screens for Home Assistant using ESPHome and LVGL, enhancing smart home interfaces. This integration is essential for developers looking to create more interactive and user-friendly home automation solutions.",
+      "sourceUrl": "https://github.com/MaxGramser/homeassistant_espscreen",
       "sourceName": "GitHub",
-      "timeAgo": "4h ago"
+      "timeAgo": "1h ago"
     }
   ]
 }
