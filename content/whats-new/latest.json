@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-26T11:59:18.214Z",
+  "lastUpdated": "2026-12-26T21:07:19.349Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Freenet 1.0 Released: A Milestone for Decentralized Internet",
-      "category": "Open Source",
-      "summary": "Freenet 1.0 has been officially released, marking a significant advancement in decentralized internet technology. This version enhances user privacy and freedom of expression, making it a crucial tool for developers interested in secure and anonymous communication.",
-      "sourceUrl": "https://freenet.org/about/news/freenet-1-0/",
-      "sourceName": "Freenet",
-      "timeAgo": "17h ago"
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "category": "AI & LLMs",
+      "summary": "New laptop-sized open models for frontier AI have been developed, marking a significant advancement in making powerful AI more accessible. This development is crucial for engineers and developers looking to leverage AI capabilities in portable applications.",
+      "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "sourceName": "epoch.ai",
+      "timeAgo": "4h ago"
     },
     {
       "id": "2",
-      "title": "Happy Eyeballs v3 Implementation in Firefox",
-      "category": "Web Development",
-      "summary": "Firefox has implemented Happy Eyeballs v3, a protocol designed to improve connection times by trying both IPv4 and IPv6 simultaneously. This advancement is crucial for developers aiming to enhance user experience and connectivity in their web applications.",
-      "sourceUrl": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "sourceName": "IETF",
-      "timeAgo": "5h ago"
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "category": "Security",
+      "summary": "A critical vulnerability in Proxmox VE has been discovered, allowing container console users to execute commands with root privileges on the host system. Developers and system administrators should prioritize patching this flaw to secure their environments.",
+      "sourceUrl": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "sourceName": "stepsecurity.io",
+      "timeAgo": "3h ago"
     },
     {
       "id": "3",
-      "title": "Thin NbP Wires Outperform Copper in Computer Chips",
-      "category": "Systems & Architecture",
-      "summary": "Research reveals that thin niobium phosphide (NbP) wires outperform traditional copper in computer chips, offering superior performance and efficiency. This development is significant for engineers focused on advancing semiconductor technology and enhancing chip design.",
-      "sourceUrl": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "sourceName": "ASM International",
-      "timeAgo": "11h ago"
+      "title": "Simpler, Faster, Alternative to Nix",
+      "category": "Open Source",
+      "summary": "A new project has emerged as a simpler and faster alternative to Nix, aiming to streamline package management and development workflows. This could significantly benefit developers looking for efficient solutions in their open-source projects.",
+      "sourceUrl": "https://namios.dev/#",
+      "sourceName": "namios.dev",
+      "timeAgo": "7h ago"
     },
     {
       "id": "4",
-      "title": "Abandonment of Safe Medical Advice by LLMs Under Patient Resistance",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
       "category": "AI & LLMs",
-      "summary": "A recent study highlights the challenges faced by large language models (LLMs) in providing safe medical advice when patients resist recommendations. This finding is critical for AI developers and healthcare professionals working on integrating AI into medical practices.",
+      "summary": "A recent study highlights the challenges faced by large language models (LLMs) in providing safe medical advice when patients resist recommendations. This raises important considerations for developers working on AI applications in healthcare.",
       "sourceUrl": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "sourceName": "Science",
-      "timeAgo": "5h ago"
+      "sourceName": "science.org",
+      "timeAgo": "14h ago"
     },
     {
       "id": "5",
-      "title": "Touch Screens for Home Assistant: A New Integration",
-      "category": "Open Source",
-      "summary": "A new project on GitHub introduces touch screens for Home Assistant using ESPHome and LVGL, enhancing smart home interfaces. This integration is essential for developers looking to create more interactive and user-friendly home automation solutions.",
+      "title": "Touch screens for Home Assistant – esphome / lvgl",
+      "category": "Web Development",
+      "summary": "A new project on GitHub introduces touch screen integration for Home Assistant using esphome and lvgl, enhancing the user interface for smart home applications. This development is significant for web engineers looking to improve user interactions in IoT environments.",
       "sourceUrl": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "sourceName": "GitHub",
-      "timeAgo": "1h ago"
+      "sourceName": "github.com",
+      "timeAgo": "10h ago"
     }
   ]
 }
