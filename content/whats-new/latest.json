@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-27T12:11:35.046Z",
+  "lastUpdated": "2026-12-27T21:36:56.318Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "New Collision Attacks on SHA-512 Demonstrated",
-      "category": "Security",
-      "summary": "Researchers have unveiled practical collision attacks on the SHA-512 hash function, achieving collisions in 37 and 38 steps. This development raises significant concerns for cryptographic security, urging developers to reconsider their reliance on SHA-512 in secure applications.",
-      "sourceUrl": "https://eprint.iacr.org/2026/3595",
-      "sourceName": "eprint.iacr.org",
-      "timeAgo": "1h ago"
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "category": "AI & LLMs",
+      "summary": "Nvidia's AI chips have significantly increased their share of the world's extreme ultraviolet (EUV) lithography capacity, rising from 1% in 2023 to 6-9%. This development highlights the growing demand for advanced AI hardware and its implications for semiconductor manufacturing.",
+      "sourceUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "sourceName": "epoch.ai",
+      "timeAgo": "8h ago"
     },
     {
       "id": "2",
-      "title": "Asahi Linux Progress Report 7.4 Released",
-      "category": "Open Source",
-      "summary": "The latest progress report on Asahi Linux highlights significant advancements in bringing Linux support to Apple Silicon. This is crucial for developers looking to leverage Linux on new hardware, expanding the ecosystem of open-source software.",
-      "sourceUrl": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "sourceName": "asahilinux.org",
-      "timeAgo": "1h ago"
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "category": "Web Development",
+      "summary": "The new JSON Huang algorithm enables efficient parsing of JSON data using GPU resources, potentially accelerating data processing tasks in web applications. This advancement could lead to significant performance improvements for developers dealing with large datasets.",
+      "sourceUrl": "http://chunkofcoal.com/posts/gpu-json/",
+      "sourceName": "chunkofcoal.com",
+      "timeAgo": "4h ago"
     },
     {
       "id": "3",
-      "title": "Dav1d 1.6.0 Concorde Released with Performance Improvements",
-      "category": "Web Development",
-      "summary": "The release of Dav1d 1.6.0 introduces optimizations that enhance the performance of AV1 video decoding. This is particularly relevant for web developers and engineers working with video streaming, as it improves playback efficiency across platforms.",
-      "sourceUrl": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "sourceName": "jbkempf.com",
-      "timeAgo": "5h ago"
+      "title": "New Collision Attacks on SHA-512",
+      "category": "Security",
+      "summary": "Recent research has unveiled new collision attacks on the SHA-512 hashing algorithm, raising concerns about its security in cryptographic applications. Developers and engineers should be aware of these vulnerabilities as they may necessitate updates to security protocols.",
+      "sourceUrl": "https://eprint.iacr.org/2026/3595",
+      "sourceName": "eprint.iacr.org",
+      "timeAgo": "10h ago"
     },
     {
       "id": "4",
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "category": "AI & LLMs",
-      "summary": "Intel has announced that its D270 GPU is now optimized for the latest AI models, enhancing performance for machine learning tasks. This is a significant development for AI engineers who require robust hardware to support complex computations.",
-      "sourceUrl": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "sourceName": "intel.com",
-      "timeAgo": "7h ago"
+      "title": "Asahi Linux Progress Linux 7.4",
+      "category": "Open Source",
+      "summary": "The latest progress report on Asahi Linux 7.4 highlights significant advancements in making Linux run on Apple Silicon Macs. This is crucial for developers looking to leverage open-source solutions on new hardware platforms.",
+      "sourceUrl": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "sourceName": "asahilinux.org",
+      "timeAgo": "11h ago"
     },
     {
       "id": "5",
-      "title": "WorldFlow: Large-scale Text-to-Video Generation in Representation Space",
-      "category": "AI & LLMs",
-      "summary": "The introduction of WorldFlow showcases advancements in text-to-video generation, enabling the creation of videos from textual descriptions. This technology holds potential for content creators and developers looking to innovate in multimedia applications.",
-      "sourceUrl": "https://tianxingwu.github.io/pages/WorldFlow/",
-      "sourceName": "tianxingwu.github.io",
-      "timeAgo": "7h ago"
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "category": "Web Development",
+      "summary": "Tailremote is a new WebRTC-based desktop streaming solution that is compact enough to fit on a floppy disk, showcasing innovative approaches to remote desktop technology. This could inspire developers to create lightweight applications that prioritize efficiency.",
+      "sourceUrl": "https://github.com/LewisOrton/tailremote",
+      "sourceName": "github.com",
+      "timeAgo": "3d ago"
     }
   ]
 }
