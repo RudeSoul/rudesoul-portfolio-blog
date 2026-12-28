@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-27T21:36:56.318Z",
+  "lastUpdated": "2026-12-28T14:54:30.310Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "category": "AI & LLMs",
-      "summary": "Nvidia's AI chips have significantly increased their share of the world's extreme ultraviolet (EUV) lithography capacity, rising from 1% in 2023 to 6-9%. This development highlights the growing demand for advanced AI hardware and its implications for semiconductor manufacturing.",
-      "sourceUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "sourceName": "epoch.ai",
-      "timeAgo": "8h ago"
+      "title": "OpenSSH 10.7 Released",
+      "category": "Open Source",
+      "summary": "The latest version of OpenSSH, 10.7, has been released, introducing new features and security enhancements. Developers should upgrade to ensure they are using the most secure and efficient version of this essential tool for secure communication.",
+      "sourceUrl": "https://www.openssh.org/releasenotes.html",
+      "sourceName": "OpenSSH",
+      "timeAgo": "1h ago"
     },
     {
       "id": "2",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
       "category": "Web Development",
-      "summary": "The new JSON Huang algorithm enables efficient parsing of JSON data using GPU resources, potentially accelerating data processing tasks in web applications. This advancement could lead to significant performance improvements for developers dealing with large datasets.",
-      "sourceUrl": "http://chunkofcoal.com/posts/gpu-json/",
-      "sourceName": "chunkofcoal.com",
-      "timeAgo": "4h ago"
+      "summary": "FastAPI has added support for MCP, enhancing its capabilities for building APIs with improved performance. This update allows developers to leverage FastMCP for faster and more efficient API development.",
+      "sourceUrl": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "sourceName": "FastAPI",
+      "timeAgo": "2h ago"
     },
     {
       "id": "3",
-      "title": "New Collision Attacks on SHA-512",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
       "category": "Security",
-      "summary": "Recent research has unveiled new collision attacks on the SHA-512 hashing algorithm, raising concerns about its security in cryptographic applications. Developers and engineers should be aware of these vulnerabilities as they may necessitate updates to security protocols.",
-      "sourceUrl": "https://eprint.iacr.org/2026/3595",
-      "sourceName": "eprint.iacr.org",
-      "timeAgo": "10h ago"
-    },
-    {
-      "id": "4",
-      "title": "Asahi Linux Progress Linux 7.4",
-      "category": "Open Source",
-      "summary": "The latest progress report on Asahi Linux 7.4 highlights significant advancements in making Linux run on Apple Silicon Macs. This is crucial for developers looking to leverage open-source solutions on new hardware platforms.",
-      "sourceUrl": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "sourceName": "asahilinux.org",
+      "summary": "The University of Arizona has experienced a significant cybersecurity incident that has led to system outages. This event highlights the ongoing vulnerabilities in educational institutions and the need for robust security measures.",
+      "sourceUrl": "https://it.arizona.edu/incident",
+      "sourceName": "University of Arizona",
       "timeAgo": "11h ago"
     },
     {
+      "id": "4",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "category": "AI & LLMs",
+      "summary": "An engineer from Anthropic has confirmed the existence of a trojan in the Claude Desktop application, raising serious concerns about software integrity and security in AI tools. Developers must be vigilant about the security of the tools they use and the implications of such vulnerabilities.",
+      "sourceUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "sourceName": "Twitter",
+      "timeAgo": "12h ago"
+    },
+    {
       "id": "5",
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "category": "Web Development",
-      "summary": "Tailremote is a new WebRTC-based desktop streaming solution that is compact enough to fit on a floppy disk, showcasing innovative approaches to remote desktop technology. This could inspire developers to create lightweight applications that prioritize efficiency.",
-      "sourceUrl": "https://github.com/LewisOrton/tailremote",
-      "sourceName": "github.com",
-      "timeAgo": "3d ago"
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "category": "Systems & Architecture",
+      "summary": "A recent event showcased techniques for hacking the Starlink user terminal, revealing potential security flaws in satellite internet technology. This development is crucial for engineers working on secure communication systems and highlights the importance of robust security in emerging technologies.",
+      "sourceUrl": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "sourceName": "CCC Events",
+      "timeAgo": "1h ago"
     }
   ]
 }
