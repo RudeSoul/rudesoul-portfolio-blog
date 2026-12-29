@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-28T14:54:30.310Z",
+  "lastUpdated": "2026-12-29T01:18:16.889Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "OpenSSH 10.7 Released",
-      "category": "Open Source",
-      "summary": "The latest version of OpenSSH, 10.7, has been released, introducing new features and security enhancements. Developers should upgrade to ensure they are using the most secure and efficient version of this essential tool for secure communication.",
-      "sourceUrl": "https://www.openssh.org/releasenotes.html",
-      "sourceName": "OpenSSH",
-      "timeAgo": "1h ago"
+      "title": "Major breach of Ansible's official registry",
+      "category": "Security",
+      "summary": "Ansible's official registry suffered a significant security breach, compromising user data and potentially exposing sensitive information. Developers using Ansible Galaxy should immediately review their security practices and consider changing their credentials.",
+      "sourceUrl": "https://lava.security/blog/ansible-galaxy-compromise",
+      "sourceName": "Lava Security",
+      "timeAgo": "8h ago"
     },
     {
       "id": "2",
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
-      "category": "Web Development",
-      "summary": "FastAPI has added support for MCP, enhancing its capabilities for building APIs with improved performance. This update allows developers to leverage FastMCP for faster and more efficient API development.",
-      "sourceUrl": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "sourceName": "FastAPI",
-      "timeAgo": "2h ago"
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "category": "Open Source",
+      "summary": "The Linux man-pages project has ceased maintenance due to insufficient funding, raising concerns about the future of documentation for Linux systems. This development highlights the critical need for sustainable funding models in open-source projects.",
+      "sourceUrl": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "sourceName": "LWN.net",
+      "timeAgo": "5h ago"
     },
     {
       "id": "3",
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "category": "Security",
-      "summary": "The University of Arizona has experienced a significant cybersecurity incident that has led to system outages. This event highlights the ongoing vulnerabilities in educational institutions and the need for robust security measures.",
-      "sourceUrl": "https://it.arizona.edu/incident",
-      "sourceName": "University of Arizona",
+      "title": "OpenSSH 10.7 Released with New Features",
+      "category": "Open Source",
+      "summary": "The release of OpenSSH 10.7 introduces several new features and security enhancements, including improved support for modern cryptographic algorithms. Developers should consider upgrading to this version to benefit from the latest security improvements.",
+      "sourceUrl": "https://www.openssh.org/releasenotes.html",
+      "sourceName": "OpenSSH",
       "timeAgo": "11h ago"
     },
     {
       "id": "4",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "category": "AI & LLMs",
-      "summary": "An engineer from Anthropic has confirmed the existence of a trojan in the Claude Desktop application, raising serious concerns about software integrity and security in AI tools. Developers must be vigilant about the security of the tools they use and the implications of such vulnerabilities.",
-      "sourceUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "sourceName": "Twitter",
-      "timeAgo": "12h ago"
+      "title": "Check if Claude's trojan ran on your device",
+      "category": "Security",
+      "summary": "A new tool has been released to help users check if a trojan associated with Claude has executed on their devices. This is crucial for developers and engineers to ensure their systems remain secure and free from malicious software.",
+      "sourceUrl": "https://github.com/LayoutXML/Umber-Finch-check",
+      "sourceName": "GitHub",
+      "timeAgo": "4h ago"
     },
     {
       "id": "5",
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "category": "Systems & Architecture",
-      "summary": "A recent event showcased techniques for hacking the Starlink user terminal, revealing potential security flaws in satellite internet technology. This development is crucial for engineers working on secure communication systems and highlights the importance of robust security in emerging technologies.",
-      "sourceUrl": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "sourceName": "CCC Events",
-      "timeAgo": "1h ago"
+      "title": "Springer Nature websites offline for days after cyberattack",
+      "category": "Security",
+      "summary": "Springer Nature faced a significant cyberattack that took their websites offline for several days, disrupting access to critical academic resources. This incident underscores the importance of robust cybersecurity measures for organizations handling sensitive information.",
+      "sourceUrl": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "sourceName": "Science.org",
+      "timeAgo": "12m ago"
     }
   ]
 }
