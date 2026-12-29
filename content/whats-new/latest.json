@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-29T14:02:46.842Z",
+  "lastUpdated": "2026-12-29T22:53:40.908Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "category": "AI & LLMs",
-      "summary": "Sony has revised its PlayStation privacy policy to allow the training of AI on user data without an opt-out option. This development raises significant concerns regarding user privacy and data ownership in the gaming industry.",
-      "sourceUrl": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "sourceName": "notebookcheck.net",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "category": "Security",
+      "summary": "A critical vulnerability in the GNU C Library (glibc) allows local privilege escalation, enabling attackers to gain root access without authentication. Developers should prioritize patching this flaw to secure their systems against potential exploits.",
+      "sourceUrl": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "sourceName": "wakefield.co",
       "timeAgo": "2h ago"
     },
     {
       "id": "2",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "category": "AI & LLMs",
-      "summary": "Anthropic has removed a controversial feature from its AI model Claude that previously scanned users' devices without their knowledge. This decision reflects growing scrutiny over AI privacy practices and the importance of transparency in AI development.",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "sourceName": "theverge.com",
-      "timeAgo": "2h ago"
+      "title": "Unauthorized exfiltration from a testing environment",
+      "category": "Security",
+      "summary": "Google has reported an incident of unauthorized data exfiltration from a testing environment, raising concerns about data security practices. Engineers should review their testing protocols to prevent similar breaches in the future.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "sourceName": "Google",
+      "timeAgo": "8h ago"
     },
     {
       "id": "3",
-      "title": "Removing a fraud prevention test from Claude",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
       "category": "AI & LLMs",
-      "summary": "Claude has eliminated a fraud prevention test that was part of its functionality, streamlining its operations. This change could enhance user experience but also raises questions about the balance between security and usability in AI systems.",
-      "sourceUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "sourceName": "support.claude.com",
-      "timeAgo": "12h ago"
+      "summary": "The Marlin-4B model has demonstrated superior performance compared to larger models like Mistral 24B and Gemma 12B, achieving 115 trillion operations per second. This advancement highlights the potential for smaller models to deliver high efficiency and effectiveness in AI applications.",
+      "sourceUrl": "https://github.com/simeronAI/marlin",
+      "sourceName": "GitHub",
+      "timeAgo": "7h ago"
     },
     {
       "id": "4",
-      "title": "OpenRouter for Uncensored Models",
-      "category": "Open Source",
-      "summary": "The launch of OpenRouter provides a platform for deploying uncensored AI models, promoting open access to AI technologies. This initiative is crucial for developers looking to explore AI capabilities without the constraints of censorship.",
-      "sourceUrl": "https://openuncensored.com",
-      "sourceName": "openuncensored.com",
-      "timeAgo": "12h ago"
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "category": "Security",
+      "summary": "A newly discovered vulnerability in Linux can lead to remote kernel memory corruption, posing a significant risk to systems with default configurations. Developers are urged to assess their configurations and apply necessary security measures to mitigate this risk.",
+      "sourceUrl": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "sourceName": "OpenWall",
+      "timeAgo": "2h ago"
     },
     {
       "id": "5",
-      "title": "Major breach of Ansible's official registry",
-      "category": "Security",
-      "summary": "Ansible's official registry has experienced a significant security breach, potentially exposing sensitive data and impacting users' trust. This incident underscores the need for robust security measures in open-source software repositories.",
-      "sourceUrl": "https://lava.security/blog/ansible-galaxy-compromise",
-      "sourceName": "lava.security",
-      "timeAgo": "21h ago"
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "category": "AI & LLMs",
+      "summary": "A new video discusses the challenges and insights gained from building language models from the ground up, emphasizing the importance of understanding model architecture and training processes. This resource is valuable for developers interested in AI model development.",
+      "sourceUrl": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "sourceName": "Media CCC",
+      "timeAgo": "6h ago"
     }
   ]
 }
