@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2026-12-31T13:32:20.855Z",
+  "lastUpdated": "2026-12-31T22:53:09.655Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Ladybird is now available for Windows",
-      "category": "Open Source",
-      "summary": "Ladybird, a web browser built on modern web standards, has officially launched its alpha version for Windows. This development is significant as it expands the accessibility of an open-source alternative to mainstream browsers, encouraging more users to explore diverse web experiences.",
-      "sourceUrl": "https://ladybird.org/posts/windows-alpha/",
-      "sourceName": "Ladybird",
-      "timeAgo": "20h ago"
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "category": "AI & LLMs",
+      "summary": "River-1-Base has been released as a 2.66 trillion parameter open-weight model, significantly advancing the capabilities of large language models. Developers and researchers can leverage this model for various applications, pushing the boundaries of AI research and deployment.",
+      "sourceUrl": "https://river.ai/river-1-base",
+      "sourceName": "river.ai",
+      "timeAgo": "4h ago"
     },
     {
       "id": "2",
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "category": "Web Development",
-      "summary": "Chromium has been made available on F-Droid, providing users with a reliable open-source alternative to proprietary browsers. This move enhances user choice and promotes the use of open-source software in the web browsing space.",
-      "sourceUrl": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "sourceName": "F-Droid",
-      "timeAgo": "5h ago"
-    },
-    {
-      "id": "3",
-      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-      "category": "Security",
-      "summary": "A recent analysis reveals that WhatsApp's metadata collection practices compromise the integrity of its end-to-end encryption. This raises critical concerns for developers and users regarding privacy and security in messaging applications.",
-      "sourceUrl": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-      "sourceName": "Symbolic Software",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "category": "AI & LLMs",
+      "summary": "The new ChatGPT Desktop version allows users to upload local code while ensuring that training and analytics are turned off, enhancing user privacy. This feature is crucial for developers concerned about data security when using AI tools.",
+      "sourceUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "sourceName": "mooth.ai",
       "timeAgo": "7h ago"
     },
     {
+      "id": "3",
+      "title": "Claude Sift Beacon Evidence",
+      "category": "Open Source",
+      "summary": "A new open-source project, Claude Sift Beacon Evidence, has been launched, providing tools for analyzing and validating AI-generated content. This initiative is vital for developers working on AI ethics and accountability.",
+      "sourceUrl": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "sourceName": "GitHub",
+      "timeAgo": "6h ago"
+    },
+    {
       "id": "4",
-      "title": "Performance Prompts",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "category": "AI & LLMs",
-      "summary": "A new blog post discusses the concept of performance prompts, which are designed to optimize the efficiency of AI models. Developers should pay attention to these techniques as they can significantly enhance the performance of AI applications.",
-      "sourceUrl": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "sourceName": "Brendan Gregg",
-      "timeAgo": "1h ago"
+      "summary": "Recent AI audits of scientific papers have sparked discussions about the integrity of research, questioning whether errors are genuine or indicative of fraud. This highlights the importance of transparency and reliability in AI applications within academia.",
+      "sourceUrl": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "sourceName": "science.org",
+      "timeAgo": "47m ago"
     },
     {
       "id": "5",
-      "title": "ARTEX attacks and how to stop them",
-      "category": "Security",
-      "summary": "The emergence of ARTEX attacks poses new challenges for cybersecurity, with detailed strategies provided for mitigation. Engineers and developers must stay informed about these threats to protect their systems effectively.",
-      "sourceUrl": "https://stopartex.com/ttps",
-      "sourceName": "Stop ARTEX",
-      "timeAgo": "3h ago"
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "category": "Open Source",
+      "summary": "The inclusion of Chromium in F-Droid marks an important step for open-source software accessibility, allowing users to download and use a fully open-source version of the popular web browser. This development is significant for developers focused on privacy and open-source principles.",
+      "sourceUrl": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "sourceName": "F-Droid",
+      "timeAgo": "15h ago"
     }
   ]
 }
