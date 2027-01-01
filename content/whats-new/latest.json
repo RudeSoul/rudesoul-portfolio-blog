@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2027-01-01T13:59:53.416Z",
+  "lastUpdated": "2027-01-01T22:56:52.956Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "category": "AI & LLMs",
-      "summary": "The River-1-Base model, boasting 2.66 trillion parameters, has been released as an open-weight model, providing developers with a powerful tool for building advanced AI applications. This development is significant as it democratizes access to large-scale AI models, enabling innovation across various sectors.",
-      "sourceUrl": "https://river.ai/river-1-base",
-      "sourceName": "river.ai",
-      "timeAgo": "19h ago"
+      "title": "Introducing TRELLIS.3: A New Framework for Building Scalable Applications",
+      "category": "Web Development",
+      "summary": "TRELLIS.3 is a new framework developed by Microsoft that aims to simplify the process of building scalable applications. Developers should care because it offers improved performance and a more intuitive API for managing complex application architectures.",
+      "sourceUrl": "https://microsoft.github.io/TRELLIS.3/",
+      "sourceName": "Microsoft",
+      "timeAgo": "5h ago"
     },
     {
       "id": "2",
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "category": "Open Source",
-      "summary": "A recent issue raised on GitHub highlights a privacy concern where Codex Desktop is reportedly sending raw Git diffs to analytics even when the feature is disabled. This raises important questions about user data privacy and the need for transparency in open-source software practices.",
-      "sourceUrl": "https://github.com/openai/codex/issues/71902",
-      "sourceName": "GitHub",
-      "timeAgo": "6h ago"
+      "title": "OoOpsie: An Interactive Out-of-Order Pipeline Simulator",
+      "category": "Systems & Architecture",
+      "summary": "OoOpsie is a new tool that simulates out-of-order execution in pipelines, allowing developers to visualize and explore the effects of different execution orders. This can help engineers optimize their systems for better performance and efficiency.",
+      "sourceUrl": "https://ooopsie.dev/",
+      "sourceName": "OoOpsie",
+      "timeAgo": "9h ago"
     },
     {
       "id": "3",
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "category": "Open Source",
-      "summary": "The Last Shelf initiative aims to decentralize Anna's Archive, promoting open access to a wealth of digital resources. This project is crucial for preserving knowledge and ensuring that information remains accessible to all, aligning with the principles of open-source collaboration.",
-      "sourceUrl": "https://thelastshelf.org/",
-      "sourceName": "thelastshelf.org",
-      "timeAgo": "18h ago"
+      "title": "Detecting Speech Without AI: A Novel Approach in Just 18 KiB",
+      "category": "AI & LLMs",
+      "summary": "A recent paper presents a method for speech detection that operates without AI, utilizing only 18 KiB of C code. This lightweight approach could be significant for developers looking for efficient solutions in environments with limited resources.",
+      "sourceUrl": "https://arxiv.org/abs/2612.49265",
+      "sourceName": "arXiv",
+      "timeAgo": "2h ago"
     },
     {
       "id": "4",
-      "title": "localhost has automatic subdomains",
-      "category": "Web Development",
-      "summary": "A new feature allows developers to utilize automatic subdomains on localhost, streamlining local development processes. This enhancement can significantly improve workflow efficiency for web engineers working on multi-domain applications.",
-      "sourceUrl": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "sourceName": "charemza.name",
-      "timeAgo": "1h ago"
+      "title": "Vim Security Flaw: Command Execution Vulnerability Discovered",
+      "category": "Security",
+      "summary": "A newly discovered flaw in Vim allows command execution on Linux and macOS when opening files, posing a significant security risk. Developers using Vim should update their installations immediately to mitigate potential vulnerabilities.",
+      "sourceUrl": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "sourceName": "GitHub",
+      "timeAgo": "4d ago"
     },
     {
       "id": "5",
-      "title": "Optimus Gen 3 plays soccer [video]",
-      "category": "AI & LLMs",
-      "summary": "The latest demonstration of Optimus Gen 3 showcases its ability to play soccer, highlighting advancements in robotics and AI. This development is noteworthy as it illustrates the potential for AI to perform complex tasks in dynamic environments, which could have implications for future robotics applications.",
-      "sourceUrl": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-      "sourceName": "YouTube",
-      "timeAgo": "18h ago"
+      "title": "New Insights on Software Demand vs. Supply Bottlenecks",
+      "category": "Web Development",
+      "summary": "A thought-provoking article discusses the possibility that the bottleneck in software development may be due to demand rather than supply. This perspective could influence how developers and companies approach project planning and resource allocation.",
+      "sourceUrl": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "sourceName": "Codemanship",
+      "timeAgo": "7h ago"
     }
   ]
 }
