@@ -1,52 +1,52 @@
 {
-  "lastUpdated": "2027-01-01T22:56:52.956Z",
+  "lastUpdated": "2027-01-02T12:41:21.573Z",
   "period": "Last 12 Hours",
   "model": "gpt-4o-mini",
   "items": [
     {
       "id": "1",
-      "title": "Introducing TRELLIS.3: A New Framework for Building Scalable Applications",
-      "category": "Web Development",
-      "summary": "TRELLIS.3 is a new framework developed by Microsoft that aims to simplify the process of building scalable applications. Developers should care because it offers improved performance and a more intuitive API for managing complex application architectures.",
-      "sourceUrl": "https://microsoft.github.io/TRELLIS.3/",
-      "sourceName": "Microsoft",
-      "timeAgo": "5h ago"
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "category": "AI & LLMs",
+      "summary": "This article discusses the anticipated advancements in large language models (LLMs) for 2026, focusing on the integration of tools that enhance their capabilities. Developers and engineers should care because these innovations could significantly improve the efficiency and effectiveness of AI applications in various domains.",
+      "sourceUrl": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "sourceName": "Simon Willison",
+      "timeAgo": "11h ago"
     },
     {
       "id": "2",
-      "title": "OoOpsie: An Interactive Out-of-Order Pipeline Simulator",
-      "category": "Systems & Architecture",
-      "summary": "OoOpsie is a new tool that simulates out-of-order execution in pipelines, allowing developers to visualize and explore the effects of different execution orders. This can help engineers optimize their systems for better performance and efficiency.",
-      "sourceUrl": "https://ooopsie.dev/",
-      "sourceName": "OoOpsie",
-      "timeAgo": "9h ago"
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "category": "Open Source",
+      "summary": "The release of Maple Mono 8 introduces a new open-source font that features a rounded monospace design with variable weight, catering to developers' aesthetic and functional needs. This development is significant as it enhances the variety of tools available for developers, promoting better readability and user experience in coding environments.",
+      "sourceUrl": "https://font.subf.dev/?v=8",
+      "sourceName": "Subf",
+      "timeAgo": "4h ago"
     },
     {
       "id": "3",
-      "title": "Detecting Speech Without AI: A Novel Approach in Just 18 KiB",
-      "category": "AI & LLMs",
-      "summary": "A recent paper presents a method for speech detection that operates without AI, utilizing only 18 KiB of C code. This lightweight approach could be significant for developers looking for efficient solutions in environments with limited resources.",
-      "sourceUrl": "https://arxiv.org/abs/2612.49265",
-      "sourceName": "arXiv",
-      "timeAgo": "2h ago"
+      "title": "TRELLIS.3",
+      "category": "Systems & Architecture",
+      "summary": "Microsoft has released TRELLIS.3, a new framework designed to streamline the development of complex systems and architectures. This framework is crucial for engineers looking to enhance their system design processes and improve integration across various platforms.",
+      "sourceUrl": "https://microsoft.github.io/TRELLIS.3/",
+      "sourceName": "Microsoft",
+      "timeAgo": "19h ago"
     },
     {
       "id": "4",
-      "title": "Vim Security Flaw: Command Execution Vulnerability Discovered",
-      "category": "Security",
-      "summary": "A newly discovered flaw in Vim allows command execution on Linux and macOS when opening files, posing a significant security risk. Developers using Vim should update their installations immediately to mitigate potential vulnerabilities.",
-      "sourceUrl": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-      "sourceName": "GitHub",
-      "timeAgo": "4d ago"
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "category": "AI & LLMs",
+      "summary": "This article explores the challenges and strategies for teaching computing and programming to novices in a world increasingly influenced by AI technologies. It's essential for educators and developers to understand these dynamics to effectively prepare future generations for a tech-driven landscape.",
+      "sourceUrl": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "sourceName": "ACM",
+      "timeAgo": "52m ago"
     },
     {
       "id": "5",
-      "title": "New Insights on Software Demand vs. Supply Bottlenecks",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
       "category": "Web Development",
-      "summary": "A thought-provoking article discusses the possibility that the bottleneck in software development may be due to demand rather than supply. This perspective could influence how developers and companies approach project planning and resource allocation.",
-      "sourceUrl": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "sourceName": "Codemanship",
-      "timeAgo": "7h ago"
+      "summary": "OoOpsie is a new tool that simulates out-of-order execution in pipelines, allowing developers to explore and understand complex computational processes interactively. This tool is valuable for engineers looking to deepen their understanding of modern CPU architectures and improve their programming skills.",
+      "sourceUrl": "https://ooopsie.dev/",
+      "sourceName": "Show HN",
+      "timeAgo": "23h ago"
     }
   ]
 }
